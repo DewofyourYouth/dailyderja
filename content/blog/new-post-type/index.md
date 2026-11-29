@@ -18,7 +18,7 @@ dialects:
   - tunisian
 series:
   - Meta
-series_order: 2
+series_order: 3
 ---
 
 ## تأمُّل:

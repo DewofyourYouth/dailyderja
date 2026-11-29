@@ -19,7 +19,7 @@ dialects:
   - shami
 series:
   - Meta
-series_order: 4
+series_order: 6
 postLang: en
 difficulty_level: easy
 cssclasses: []

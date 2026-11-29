@@ -20,7 +20,7 @@ dialects:
   - shami
 series:
   - نسمة نهار
-series_order: 33
+series_order: 24
 postLang: ar
 difficulty_level: intermediate
 cssclasses:

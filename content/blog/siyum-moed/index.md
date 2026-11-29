@@ -15,7 +15,7 @@ dialects:
   - shami
 series:
   - نسمة نهار
-series_order: 22
+series_order: 15
 postLang: ar
 difficulty_level: intermediate
 summary: Last night we celebrated the accomplishment of finishing Seder Moed

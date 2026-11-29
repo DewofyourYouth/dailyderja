@@ -22,7 +22,7 @@ dialects:
   - shami
 series:
   - نسمة كلمة
-series_order: 12
+series_order: 13
 postLang: ar
 audioSource: tts
 cssclasses:

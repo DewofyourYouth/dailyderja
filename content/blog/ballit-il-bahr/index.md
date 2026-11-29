@@ -20,7 +20,7 @@ dialects:
   - shami
 series:
   - نسمة كلمة
-series_order: 10
+series_order: 11
 postLang: ar
 audioSource: tts
 cssclasses:

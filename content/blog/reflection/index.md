@@ -18,8 +18,8 @@ dialects:
 summary: Reflecting on my experience learning Derja before going to an engagement
   party.
 series:
-  - نسمة نهار
-series_order: 20
+  - Meta
+series_order: 4
 ---
 
 ## تأمُّل:

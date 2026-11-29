@@ -21,8 +21,8 @@ difficulty_level: intermediate
 dialects:
   - tunisian
 series:
-  - نسمة نهار
-series_order: 7
+  - نسمة كلمة
+series_order: 1
 ---
 
 ## تأمُّل:

@@ -18,8 +18,8 @@ dialects:
   - tunisian
 summary: Some surprizing things I hate.
 series:
-  - نسمة نهار
-series_order: 19
+  - نسمة فكرة
+series_order: 4
 ---
 
 ## تأمُّل:

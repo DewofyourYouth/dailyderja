@@ -8,7 +8,7 @@ postLang: ar
 difficulty_level: easy
 series:
   - نسمة كلمة
-series_order: 2
+series_order: 3
 dialects:
   - shami
 tags:

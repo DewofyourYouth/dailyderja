@@ -17,7 +17,7 @@ dialects:
   - shami
 series:
   - نسمة تقويم
-series_order: 4
+series_order: 7
 postLang: ar
 difficulty_level: advanced
 cssclasses:

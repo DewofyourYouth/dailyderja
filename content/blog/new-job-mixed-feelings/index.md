@@ -21,7 +21,7 @@ dialects:
   - shami
 series:
   - نسمة نهار
-series_order: 47
+series_order: 36
 postLang: ar
 cssclasses:
   - arabic-note

@@ -19,7 +19,7 @@ dialects:
   - shami
 series:
   - Meta
-series_order: 8
+series_order: 10
 postLang: ar
 difficulty_level: intermediate
 cssclasses:

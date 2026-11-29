@@ -22,7 +22,7 @@ dialects:
   - shami
 series:
   - نسمة نهار
-series_order: 48
+series_order: 37
 recommend:
   - slug: new-job-mixed-feelings
     why: "The entry from two weeks earlier, when the job was almost settled but the contract wasn't signed yet."

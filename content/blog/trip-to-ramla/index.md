@@ -12,7 +12,7 @@ dialects:
   - shami
 series:
   - نسمة مشوار
-series_order: 6
+series_order: 8
 postLang: ar
 difficulty_level: easy
 cssclasses:

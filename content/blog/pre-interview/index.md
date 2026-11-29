@@ -15,11 +15,11 @@ draft: false
 dialects:
   - shami
 series:
-  - نسمة نهار
+  - نسمة مشوار
 postLang: ar
 difficulty_level: easy
 summary: The pre-interview jitters.
-series_order: 23
+series_order: 5
 ---
 
 ## يوميّات

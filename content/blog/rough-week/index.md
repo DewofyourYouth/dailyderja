@@ -18,8 +18,8 @@ difficulty_level: intermediate
 dialects:
   - tunisian
 series:
-  - نسمة نهار
-series_order: 16
+  - نسمة تقويم
+series_order: 2
 ---
 
 ## تأمُّل:

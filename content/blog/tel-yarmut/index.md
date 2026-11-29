@@ -24,7 +24,7 @@ dialects:
   - shami
 series:
   - نسمة مشوار
-series_order: 8
+series_order: 10
 postLang: ar
 cssclasses:
   - arabic-note

@@ -12,7 +12,7 @@ dialects:
   - tunisian
 series:
   - Meta
-series_order: 3
+series_order: 5
 summary: I discuss the change in the site – from the Tunisian dialect – to the Levantine
   one.
 categories:
