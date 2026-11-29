@@ -14,7 +14,7 @@ categories:
   - product
 series:
   - Meta
-series_order: 5
+series_order: 7
 draft: false
 difficulty_level: easy
 ---

@@ -19,7 +19,7 @@ dialects:
   - shami
 series:
   - نسمة تقويم
-series_order: 6
+series_order: 9
 postLang: ar
 difficulty_level: easy
 pullquote: هلأ أنا بروح عالكنيس بس لشحريت، وبعدين برجع أنام.

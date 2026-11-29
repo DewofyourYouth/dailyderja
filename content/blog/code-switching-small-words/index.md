@@ -25,7 +25,7 @@ dialects:
   - tunisian
 series:
   - نسمة كلمة
-series_order: 14
+series_order: 15
 recommend:
   - slug: shami-tunsi-differences
     why: "The earlier side-by-side of ten everyday words, with audio in both dialects and a video."

@@ -23,7 +23,7 @@ dialects:
   - shami
 series:
   - نسمة كلمة
-series_order: 9
+series_order: 10
 pullquote: بس أغلب هاد كان أنا عم بعذّب حالي.
 postLang: en
 difficulty_level: intermediate

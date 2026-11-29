@@ -21,7 +21,7 @@ dialects:
   - shami
 series:
   - نسمة تقويم
-series_order: 5
+series_order: 8
 postLang: ar
 difficulty_level: easy
 pullquote: هيك كانت الأسابيع الأخيرة، بين الأعياد والصوم والصغار.

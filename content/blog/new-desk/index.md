@@ -21,7 +21,7 @@ dialects:
   - shami
 series:
   - نسمة نهار
-series_order: 49
+series_order: 38
 recommend:
   - slug: procrastination
     why: "The entry from five days earlier, when the desk and chair had arrived but the office was still a mess."

@@ -18,7 +18,7 @@ dialects:
   - shami
 series:
   - نسمة تقويم
-series_order: 7
+series_order: 10
 postLang: ar
 difficulty_level: easy
 pullquote: عشان هيك مهم نكون فرحانين ومبسوطين بهالعيد.

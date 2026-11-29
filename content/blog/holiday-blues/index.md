@@ -22,7 +22,7 @@ dialects:
   - tunisian
 series:
   - نسمة تقويم
-series_order: 1
+series_order: 4
 ---
 
 ## تأمُّل:

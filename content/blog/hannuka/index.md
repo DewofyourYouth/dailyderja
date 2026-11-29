@@ -17,8 +17,8 @@ draft: false
 dialects:
   - shami
 series:
-  - نسمة نهار
-series_order: 26
+  - نسمة مشوار
+series_order: 6
 postLang: ar
 difficulty_level: intermediate
 cssclasses:

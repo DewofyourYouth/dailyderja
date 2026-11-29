@@ -21,7 +21,7 @@ dialects:
   - shami
 series:
   - نسمة كلمة
-series_order: 3
+series_order: 4
 postLang: en
 difficulty_level: easy
 cssclasses:

@@ -17,7 +17,7 @@ categories:
   - daily-life
 series:
   - نسمة نهار
-series_order: 18
+series_order: 13
 ---
 
 ## تأمُّل:

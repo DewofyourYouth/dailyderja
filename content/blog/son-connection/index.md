@@ -23,7 +23,7 @@ dialects:
   - tunisian
 series:
   - نسمة نهار
-series_order: 14
+series_order: 12
 ---
 
 ## تأمُّل:

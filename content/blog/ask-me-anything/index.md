@@ -15,8 +15,8 @@ dialects:
 categories:
   - blog-meta
 series:
-  - نسمة نهار
-series_order: 15
+  - Meta
+series_order: 2
 ---
 
 اليوم حاولت نمشي للخدمة، أما صار مشكل في الترانات – وصلت نص الطريق و رجعت نخدم من الدار.

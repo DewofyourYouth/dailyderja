@@ -21,7 +21,7 @@ dialects:
   - tunisian
 series:
   - نسمة كلمة
-series_order: 8
+series_order: 9
 postLang: ar
 difficulty_level: easy
 cssclasses:

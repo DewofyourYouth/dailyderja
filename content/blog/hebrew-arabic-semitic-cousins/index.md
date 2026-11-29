@@ -22,7 +22,7 @@ dialects:
   - shami
 series:
   - نسمة كلمة
-series_order: 13
+series_order: 14
 postLang: ar
 cssclasses:
   - arabic-note

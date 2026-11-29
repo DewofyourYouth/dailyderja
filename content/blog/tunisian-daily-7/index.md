@@ -22,8 +22,8 @@ difficulty_level: advanced
 dialects:
   - tunisian
 series:
-  - نسمة نهار
-series_order: 6
+  - نسمة تقويم
+series_order: 1
 ---
 
 ## تأمُّل:
