@@ -11,7 +11,13 @@
      Every item is labelled with what it is (guide / diary entry / listening note) and its
      dialect. If the target doesn't share this post's primary dialect it is also marked as a
      cross-dialect comparison, so a Shami reader never lands in Tunisian unawares.
-     Missing or draft targets are skipped, so a link can point at a guide before it's published. */}}
+     Missing or draft targets are skipped, so a link can point at a guide before it's published.
+
+     External posts (e.g. on dewofyouryouth.com) use `url` + `title` instead of `slug`;
+     `site` labels where it lives (default "Dew of Your Youth"), `kind` what it is (default "In English"):
+       - url: https://www.dewofyouryouth.com/post/talk-dont-type/
+         title: "Talk, Don't Type"
+         why: "..." */}}
 {{- $page := . -}}
 {{- $dialects := .Params.dialects | default slice -}}
 {{- $primary := "" -}}
@@ -20,8 +26,12 @@
 {{- $items := slice -}}
 {{- range .Params.recommend -}}
   {{- $why := .why -}}
+  {{- if .url -}}
+    {{- $items = $items | append (dict "url" .url "title" .title "site" (.site | default "Dew of Your Youth") "kind" (.kind | default "In English") "why" $why) -}}
+  {{- else -}}
   {{- with site.GetPage (printf "/blog/%s" .slug) -}}
     {{- $items = $items | append (dict "p" . "why" $why) -}}
+  {{- end -}}
   {{- end -}}
 {{- end -}}
 
@@ -32,6 +42,14 @@
   <p class="dd-ctx__h">{{ $heading }}</p>
   <ul class="dd-ctx__list">
     {{- range . }}
+      {{- if .url }}
+    <li class="dd-ctx__item dd-ctx__item--external">
+      <span class="dd-ctx__meta"><span class="dd-ctx__kind">{{ .kind }}</span><span class="dd-ctx__kind">{{ .site }}</span></span>
+      <a class="dd-ctx__link" href="{{ .url }}" target="_blank" rel="noopener">{{ .title }} ↗</a>
+      {{- with .why }}<p class="dd-ctx__why">{{ . | markdownify | replaceRE `(\p{Arabic}[\p{Arabic}\p{Mn} ]*\p{Arabic}|\p{Arabic})` `<bdi lang="ar">$1</bdi>` | safeHTML }}</p>{{ end }}
+    </li>
+      {{- continue }}
+      {{- end }}
       {{- $p := .p -}}
       {{- $td := $p.Params.dialects | default slice -}}
       {{- $kind := "Diary entry" -}}

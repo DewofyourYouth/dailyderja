@@ -22,6 +22,11 @@ postLang: ar
 difficulty_level: easy
 cssclasses:
   - arabic-note
+recommend:
+  - url: https://www.dewofyouryouth.com/post/talk-dont-type/
+    title: "Talk, Don't Type: A Bot That Won't Let Me Type My Arabic"
+    kind: "Behind Daily Derja"
+    why: "Where this bot ended up five months later: the Whisper and LLM pipeline behind it, and the numbers on whether talking instead of typing actually worked."
 ---
 
 ## خاطِرة

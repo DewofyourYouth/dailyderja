@@ -26,6 +26,11 @@ series_order: 10
 postLang: ar
 cssclasses:
   - arabic-note
+recommend:
+  - url: https://www.dewofyouryouth.com/post/talk-dont-type/
+    title: "Talk, Don't Type: A Bot That Won't Let Me Type My Arabic"
+    kind: "Behind Daily Derja"
+    why: "How this blog actually gets written: a Telegram bot that makes me say every post out loud in Shami, so an LLM can't ghostwrite it for me."
 ---
 
 <!-- raw-transcript
