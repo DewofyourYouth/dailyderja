@@ -1,20 +1,22 @@
 ---
 title: "Thinking as Exercise"
-description:
-summary: "Reflection on outsourcing thought to AI and why deliberate mental work matters as much as physical training."
+description: "A short Shami Arabic reflection on leaning on Claude to plan my day, and why thinking, like exercise, now has to be done on purpose. With IPA vocab."
+summary: "When life was hard, it was the workout. Now we drive to a desk and have to exercise on purpose. Handing my daily planning to AI did the same to thinking."
 date: 2026-11-30T13:06:39+03:00
 tags:
   - shami-arabic
-  - artificial-intelligence
+  - dialect-notes
+  - daily-reflection
+  - ai
   - thinking
+  - exercise
   - habits
-  - modern-life
-  - self-discipline
-  - cognition
+  - routine
+  - productivity
 categories:
   - language-learning
-difficulty_level:
-pullquote:
+difficulty_level: intermediate
+pullquote: "التفكير هو واحد من أهم إشي عندك — ما بنفع تعطيه للكمبيوتر."
 draft: false
 dialects:
   - shami
@@ -60,6 +62,11 @@ cssclasses:
 
 | Arabic | IPA | Meaning |
 | ------ | --- | ------- |
+| في مَيْل نِتْرُك | /fi meːl ˈnitrok/ | there's a tendency to leave (it) — مَيل = «leaning, tendency» |
+| ما كان في داعي | /ma kaːn fi ˈdaːʕi/ | there was no need — داعي = «reason, call for» |
+| إذا بدّك تضلّ بصحّة | /ʔiza ˈbiddak tˈdˤall bisˤˈsˤiħħa/ | if you want to stay healthy — ضلّ = «to stay, keep on» |
+| بتحسّ حالك تقيل | /bitˈħiss ˈħaːlak ˈtʔiːl/ | you feel sluggish — حالك = «yourself»; ثقيل is said تقيل |
+| ما بنفع تعطيه | /ma ˈbinfaʕ tiʕˈtˤiː/ | you can't hand it over — ما بنفع = «it won't do / you can't» |
 
 ---
 {{< ltr >}}
