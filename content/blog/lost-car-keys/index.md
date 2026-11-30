@@ -37,7 +37,7 @@ cssclasses:
 
 ابني ضيّع مفاتيح السيارة، عشان هيك ودّيت الولاد عالمدرسة بالباص.
 
-ابني حاسس بزنب، بس ممكن هلق يذكر إنه ممنوع يلعب بمفاتيح السيارة.
+ابني حاسس بذنب، بس ممكن هلق يذكر إنه ممنوع يلعب بمفاتيح السيارة.
 
 {{< subscribe >}}
 
@@ -49,7 +49,7 @@ cssclasses:
 | ---------------- | --------------------- | -------------------------------------------------------- |
 | عشان هيك         | /ʕaˈʃaːn heːk/        | «that's why» — common Shami connector                    |
 | هلق              | /halʔ/                | «now» — classic Levantine marker word (ق → glottal stop) |
-| حاسس بزنب        | /ˈħaːses bˈzanb/      | «feeling guilty»                                         |
+| حاسس بذنب        | /ˈħaːses bˈzanb/      | «feeling guilty» — written ذ, said /z/ in Shami          |
 | ممنوع يلعب بـ... | /mamˈnuːʕ jelˈʕab b-/ | «not allowed to play with...»                            |
 
 ## فيديو
