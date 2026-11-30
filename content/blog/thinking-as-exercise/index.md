@@ -16,7 +16,7 @@ tags:
 categories:
   - language-learning
 difficulty_level: intermediate
-pullquote: "التفكير هو واحد من أهم إشي عندك — ما بنفع تعطيه للكمبيوتر."
+pullquote: "التفكير من أهم الإشيا اللي عندك — ما بنفع تسلّمه للكمبيوتر."
 draft: false
 dialects:
   - shami
@@ -56,11 +56,12 @@ cssclasses:
 
 | Arabic | IPA | Meaning |
 | ------ | --- | ------- |
-| في مَيْل نِتْرُك | /fi meːl ˈnitrok/ | there's a tendency to leave (it) — مَيل = «leaning, tendency» |
+| بيني وبين حالي | /ˈbeːni w beːn ˈħaːli/ | to myself, privately — literally «between me and myself» |
+| يرتّبلي يومي | /jratˈtibli ˈjoːmi/ | arranges my day for me — ـلي = «for me», attached to the verb |
 | ما كان في داعي | /ma kaːn fi ˈdaːʕi/ | there was no need — داعي = «reason, call for» |
 | إذا بدّك تضلّ بصحّة | /ʔiza ˈbiddak tˈdˤall bisˤˈsˤiħħa/ | if you want to stay healthy — ضلّ = «to stay, keep on» |
 | بتحسّ حالك تقيل | /bitˈħiss ˈħaːlak ˈtʔiːl/ | you feel sluggish — حالك = «yourself»; ثقيل is said تقيل |
-| ما بنفع تعطيه | /ma ˈbinfaʕ tiʕˈtˤiː/ | you can't hand it over — ما بنفع = «it won't do / you can't» |
+| ما بنفع تسلّمه | /ma ˈbinfaʕ tsalˈlimo/ | you can't hand it over — سلّم = «to hand over», ما بنفع = «it won't do» |
 
 ---
 {{< ltr >}}
