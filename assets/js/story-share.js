@@ -1,7 +1,7 @@
 // Instagram story share (layouts/partials/story-share.html) → GA4 `story_share`.
 // The link downloads the story card by default. On touch devices that can share
 // files it opens the share sheet with the card instead and copies the post link
-// for a link sticker. The card is fetched as the button nears the viewport,
+// for a link sticker, UTM-tagged. The card is fetched as the button nears the viewport,
 // because iOS Safari refuses navigator.share() if the tap waits on a download.
 // Desktop browsers can share files too, but their share sheets have no
 // Instagram, so share mode is for touch devices only.
@@ -36,6 +36,10 @@
   var file = null;
   var timer;
 
+  // UTM-tagged so link-sticker visits show up as instagram / story in GA.
+  var link = new URL(btn.dataset.storyUrl);
+  link.search = "utm_source=instagram&utm_medium=story&utm_campaign=story_share";
+
   var say = function (text) {
     if (!status) return;
     status.textContent = text;
@@ -58,7 +62,7 @@
     if (!file) { track("download"); return; } // not fetched yet: fall back to the download
     e.preventDefault();
     if (navigator.clipboard) {
-      navigator.clipboard.writeText(btn.dataset.storyUrl)
+      navigator.clipboard.writeText(link.href)
         .then(function () { say("Link copied. Paste it into a link sticker."); })
         .catch(function () {});
     }
