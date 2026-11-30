@@ -49,7 +49,7 @@ All blog posts live in `content/blog/<slug>/index.md`. Each post directory can i
 - `dialects` — dialect taxonomy for filtering
 - `description` — the meta/OG/Twitter description (≈150 chars). Falls back to `summary`, then a plain-text excerpt. Write it for search: what the page actually contains. Don't promise lyrics, full translations, native audio, etc. unless the post has them.
 - `seoTitle` — optional; replaces `<title>`/`og:title` entirely (no " · The Daily Derja" suffix) so the visible H1 can keep its personality. Keep it ≲60 chars.
-- `recommend` — optional list of `{slug, why}` rendered as "Read it in context" (on guides/music notes) or "Go deeper" (on diary entries). `why` is one specific sentence about what the reader will find there. Missing or draft targets are skipped.
+- `recommend` — optional list of `{slug, why}` rendered as "Read it in context" (on guides/music notes) or "Go deeper" (on diary entries). `why` is one specific sentence about what the reader will find there. Missing or draft targets are skipped. For an external post (e.g. on dewofyouryouth.com) use `{url, title, why}` instead of `slug`; optional `site` (default "Dew of Your Youth") and `kind` (default "In English", e.g. "Behind Daily Derja") set the labels.
 - `audioSource` — `tts` (generated with the daily_derja_tools pipeline), `learner` (Jacob's voice), or `native`. Set it only when known; it renders a one-line label under the post.
 
 Series landing pages live in `content/series/`.
