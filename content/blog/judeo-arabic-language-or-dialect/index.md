@@ -1,21 +1,26 @@
 ---
 title: "Judeo-Arabic: Language or Dialect?"
-description:
-summary: "Exploring Judeo-Arabic speech in Tunisia and the ambiguous boundary between dialect variation and distinct language."
+description: "Is Judeo-Arabic a language or a dialect? A short Levantine Arabic note on Djerba's Jewish Arabic, a Tunisian friend's reaction, and the word «جنجة»."
+summary: "I sent a Tunisian friend a video of a Jewish woman from Djerba. She understood most of it, but not all — so is Judeo-Arabic a dialect or a language?"
 date: 2026-12-06T22:04:28+03:00
 tags:
   - judeo-arabic
-  - tunisian-arabic
+  - tunisian
   - djerba
-  - language-variation
   - dialect-notes
+  - dialect-comparison
+  - jewish-heritage
   - shami-arabic
-  - linguistic-identity
-  - arabic-communities
+  - arabic-hebrew
 categories:
   - language-learning
-difficulty_level:
-pullquote:
+difficulty_level: intermediate
+pullquote: "أنا مش لينغويست، وما بعرف إمتى اللهجة بتصير لغة مختلفة."
+recommend:
+  - slug: notes-from-djerba
+    why: "The trip to Djerba itself: the Hara Kabira, El Ghriba, and the Jewish community still living there."
+  - slug: hebrew-arabic-semitic-cousins
+    why: "How Hebrew and Arabic share roots, which helps explain how Judeo-Arabic could mix both."
 draft: false
 dialects:
   - shami
@@ -53,27 +58,13 @@ cssclasses:
 
 ## خاطِرة
 
-ما في ناس يهود كتير هلأ بالعالم العربي.
+ما في ناس يهود كتير هلأ بالعالم العربي. بس بالماضي كان في ناس يهود كتير بيحكوا عربي، وعادة بيكتبوا العربي بالحروف العبرية، وممكن يحكوا شوي غير عن الناس اللي مش يهود.
 
-بس بالماضي كان كتير ناس يهودي ويحكيوا بالعربي، وعادة يكتبوا العربي بالحروف العبرية، وممكن يحكيوا شوي غريبة غير من الناس المش يهودي.
+اسم اللغة اللي بيحكوا فيها العربية اليهودية، بس أنا مش فاهم إذا هي غير عن اللغة العربية بشكل عام أو هي لغة تانية. يعني ممكن هي نفس اللغة، بس بلهجة شوي غير.
 
-اسم اللغة يلي بيحكوا فيها اسمه العربية اليهودية، بس أنا مش فاهم إذا هي غير من اللغة العربي بشكل عام أو هي لغة أخرى.
+بجزيرة جربة بتونس في حارة يهودية، وهناك بيحكوا عربي، بس شكله بيشبه العربي التونسي العادي كتير. بعتت لصديقتي من تونس فيديو لواحدة أصلها من جربة، وهي بتحكي بالعربية اليهودية. قالتلي مبيّن إنها لهجة مختلفة، بس قريبة للتونسي. وحكتلي إنها ما فهمت كل إشي. فهمت أغلب اللي بتحكيه، بس مش كل إشي. بشكل عام هي لهجة مختلفة، بس قريبة. أنا مش لينغويست، وما بعرف إمتى اللهجة بتصير لغة مختلفة.
 
-يعني ممكن هي نفس اللغة بس باللهجة شوي.
-
-بجزيرة جربة بتونس، في حارة يهودية، وهناك بيحكوا عربي، بس شكله بيشبه العربي التونسي العادي كتير.
-
-بعتت لصديقتي من تونس فيديو في واحدة وهي تحكي بالعربية اليهودية، هي من جربة من أصلها.
-
-مبين لهجة مختلف بس قريب للتونسي.
-
-وهي تحكيلي وما فهمت كل إشي. فهمت أغلب من الأشياء تحكي بس مش كل إشي.
-
-بشكل عام هو لهجة مختلف، بس أقرب.
-
-أنا مش لينغويست وما بفهم متى نوع مختلف بصير لهجة.
-
-لما كانت في تونس، اتعلمت كلمة واحدة وكل يهودي تونسي بيفهمها، وهو مش يهودي ما بفهمها، وهي "جنجة". معناها فتزو وطفلة سمينة.
+لما كنت في تونس، تعلمت كلمة وحدة كل يهودي تونسي بيفهمها، واللي مش يهودي ما بيفهمها، وهي «جنجة». معناها «fatso»، يعني طفلة سمينة.
 
 {{< subscribe >}}
 
@@ -81,6 +72,12 @@ cssclasses:
 
 | Arabic | IPA | Meaning |
 | ------ | --- | ------- |
+| اللي مش يهود | /ˈʔilli miʃ jaˈhuːd/ | those who aren't Jewish (اللي + مش = «who aren't») |
+| شوي غير عن | /ˈʃwajje ɣeːr ʕan/ | a bit different from (غير عن, not غير من) |
+| مبيّن إنها | /mbaˈjjen ˈʔinnha/ | it seems that it's… / clearly it's… |
+| ما فهمت كل إشي | /ma ˈfehmat kull ˈʔiʃi/ | she didn't understand everything (إشي = «thing») |
+| إمتى | /ˈʔimta/ | when? (Shami for MSA «متى») |
+| بتصير | /bitˈsˤiːr/ | becomes (صار = «to become») |
 
 ---
 {{< ltr >}}
