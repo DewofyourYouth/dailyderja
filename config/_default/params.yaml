@@ -49,3 +49,10 @@ article:
 # list "DailyDerja Readers", double opt-in -> /welcome/ (ebook download).
 newsletter:
   brevoAction: "https://6178fa53.sibforms.com/serve/MUIFAGqay95o79ep50EypAfkp9QvvxC-pOXjSdDBR5QWSKfIGw2ULdE1ZNZ0HU269czcmDujsKWFn8unfAiG9kJ3eVUNH361JB3zEMNfhHsniUqhbKVn7QuVz0Jy7wV0xOxg2eJb_UeKwvyA0TwIJGn7JvtIhUMywJXdJB_smK_gB3wv7uxe8Ti9L-zo5ejTMuoxQzofKwd_mod2MA=="
+
+# Floating support button (rendered by layouts/_default/baseof.html).
+buymeacoffee:
+  identifier: "dailyderja"
+  globalWidget: true
+  globalWidgetColor: "#FFDD00"
+  globalWidgetPosition: "Right"
