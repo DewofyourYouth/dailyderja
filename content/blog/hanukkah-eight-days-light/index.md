@@ -1,21 +1,27 @@
 ---
 title: "Hanukkah: Eight Days of Light"
-description:
-summary: "Hanukkah begins Friday evening and lasts eight days, commemorating the Jewish victory over Greek-Macedonian forces and the miracle of oil in the Second Temple."
+seoTitle: "Hanukkah in Levantine Arabic: Candles, Oil and Sufganiyot"
+description: "A short Shami Arabic reflection on Hanukkah: eight nights of candles, the oil miracle in the Temple, and customs like sufganiyot, latkes and the dreidel."
+summary: "One more candle each night, a day's worth of oil that burned for eight, and fried sufganiyot and latkes: Hanukkah told in everyday Levantine Arabic."
 date: 2026-12-08T22:27:16+03:00
 tags:
   - hanukkah
   - jewish-holidays
+  - jewish-calendar
+  - faith-culture
   - shami-arabic
-  - levantine-culture
-  - temple-history
-  - miracle
-  - family-traditions
+  - dialect-notes
   - menorah
+  - holiday-food
+  - vocabulary
 categories:
+  - faith-culture
   - language-learning
-difficulty_level:
-pullquote:
+difficulty_level: intermediate
+pullquote: "بس صارت معجزة، والزيت ضلّه شغّال تمن أيام كاملين لحد ما قدروا يجهزوا زيت جديد."
+recommend:
+  - slug: zot-hanukkah
+    why: "Last year's final night of Hanukkah, spent praying for healing at Rachel's Tomb."
 draft: false
 dialects:
   - shami
@@ -73,8 +79,13 @@ cssclasses:
 
 ## كلام
 
-| Arabic | IPA | Meaning |
-| ------ | --- | ------- |
+| Arabic         | IPA                 | Meaning                                                       |
+| -------------- | ------------------- | ------------------------------------------------------------- |
+| بَلَّش           | /ˈballaʃ/           | it started (Shami for «بدأ»)                                  |
+| مِنْضَوّي شَمْعة   | /menˈdˤawwi ˈʃamʕa/ | we light a candle (مِن- = «we» prefix + ضوّى «to light»)       |
+| ما كان في غير  | /ma kaːn fiː ɣeːr/  | there was only… («غير» = «except», so «nothing but»)          |
+| ضَلّه شَغّال      | /ˈdˤallo ʃaˈɣɣaːl/  | it kept burning (ضلّ + participle = «kept on doing»)          |
+| لَحَدّ ما        | /laˈħadd ma/        | until (followed by a verb)                                    |
 
 ---
 {{< ltr >}}
