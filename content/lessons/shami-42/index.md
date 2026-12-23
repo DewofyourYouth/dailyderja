@@ -343,6 +343,7 @@ sentences:
     - exceeded, went over (a limit)
   - - انقلب
     - flipped over, turned over; turned (into the opposite)
+  audio: /audio/lessons/kull-shi-zad-an-haddo.mp3
 - ar: لازم تحط حد لوقت الشاشة.
   en: You have to set a limit on screen time.
   ar_chunks:
@@ -906,6 +907,7 @@ sentences:
     - 7
   - - .
     - 0
+  audio: /audio/lessons/two-people-video-perfectionism.mp3
 - ar: المثالية ممكن تكون سلبية أو إيجابية أو الاتنين سوا.
   en: Perfectionism can be negative, or positive, or both together.
   literal: the-perfectionism possible it-be negative or positive or the-two together
@@ -967,6 +969,7 @@ sentences:
     - 7
   - - .
     - 0
+  audio: /audio/lessons/perfectionism-negative-positive-both.mp3
 - ar: المثالية ممكن يشوفوها ناس مرض أو اضطراب نفسي.
   en: Some people may see perfectionism as an illness or a psychological disorder.
   literal: the-perfectionism possible they-see-it people illness or disturbance psychological
@@ -1028,6 +1031,7 @@ sentences:
     - 7
   - - .
     - 0
+  audio: /audio/lessons/perfectionism-seen-as-disease.mp3
 - ar: هذا تعبير كتير مشهور في الشرق الأوسط.
   en: This is a very famous expression in the Middle East.
   literal: this expression very famous in the-East the-Middle
@@ -1076,6 +1080,7 @@ sentences:
   words:
   - - مَشْهور
     - famous
+  audio: /audio/lessons/expression-famous-middle-east.mp3
 - ar: كيف ممكن نتغلب على مشكلة الزحمة في الشارع؟
   en: How can we overcome the problem of traffic on the street?
   literal: how possible we-overcome on problem the-crowding in the-street?
@@ -1124,6 +1129,7 @@ sentences:
   words:
   - - نتغلّب على
     - (that) we overcome
+  audio: /audio/lessons/how-can-we-overcome-traffic.mp3
 - ar: المثالية ممكن تكون جزء طبيعي من حياتنا.
   en: Perfectionism can be a natural part of our lives.
   literal: the-perfectionism possible it-be part natural from our-life
@@ -1177,6 +1183,7 @@ sentences:
     - 6
   - - .
     - 0
+  audio: /audio/lessons/perfectionism-natural-part-of-life.mp3
 - ar: إلها آثار سلبية، وكمان بالعكس، ممكن آثار إيجابية.
   en: It has negative effects, and also the opposite, possibly positive effects.
   literal: to-it effects negative, and-also by-the-opposite, possible effects positive
@@ -1233,6 +1240,7 @@ sentences:
   words:
   - - إيجابي · إيجابية
     - positive
+  audio: /audio/lessons/has-negative-and-positive-effects.mp3
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.
