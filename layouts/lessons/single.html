@@ -12,10 +12,15 @@
       {{ range $i, $s := .Params.sentences }}
       <article class="example-card" id="n{{ add $i 1 }}">
         <div class="example-card__top">
-          <p class="example-card__ar" dir="rtl" lang="ar">{{ $s.ar }}</p>
+          <p class="example-card__ar" dir="rtl" lang="ar">{{ with $s.ar_chunks }}{{- range . }}{{ if index . 1 }}<span class="lp-c lp-c{{ add (mod (sub (index . 1) 1) 8) 1 }}">{{ index . 0 }}</span>{{ else }}{{ index . 0 }}{{ end }}{{ end -}}{{ else }}{{ $s.ar }}{{ end }}</p>
           {{ with $s.audio }}{{ partial "audio-pron.html" (dict "src" . "page" $ "label" $s.ar) }}{{ end }}
         </div>
-        <p class="example-card__en" dir="ltr" lang="en">{{ $s.en }}</p>
+        <p class="example-card__en" dir="ltr" lang="en">{{ with $s.en_chunks }}{{- range . }}{{ if index . 1 }}<span class="lp-c lp-c{{ add (mod (sub (index . 1) 1) 8) 1 }}">{{ index . 0 }}</span>{{ else }}{{ index . 0 }}{{ end }}{{ end -}}{{ else }}{{ $s.en }}{{ end }}</p>
+        {{ with $s.words }}
+        <ul class="lp-words" dir="ltr" lang="en" aria-label="Words in this sentence">
+          {{ range . }}<li><bdi dir="rtl" lang="ar">{{ index . 0 }}</bdi> <span>{{ index . 1 }}</span></li>{{ end }}
+        </ul>
+        {{ end }}
         <div class="example-card__meta" dir="ltr" lang="en">
           <span class="example-card__tag">{{ add $i 1 }}</span>
           {{ if $s.checking }}<span class="example-card__tag">being checked</span>{{ end }}
