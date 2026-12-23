@@ -1,5 +1,8 @@
 {{ define "main" }}
 <article class="lesson-phrases max-w-prose mx-auto" dir="ltr" lang="en">
+  {{ with .Resources.GetMatch "featured.*" }}{{ $i := .Resize "1200x q80" }}
+  <img class="lesson-phrases__cover" src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.Params.coverAlt }}">
+  {{ end }}
   <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
   <div class="prose dark:prose-invert">{{ .Content }}</div>
   {{ range slice (dict "k" "shami" "t" "Shami (Levantine)") (dict "k" "tunisian" "t" "Tunisian") }}
@@ -8,7 +11,10 @@
     <h2 class="learn__h"><span>{{ if eq $k "shami" }}Shami (Levantine){{ else }}Tunisian{{ end }}</span></h2>
     <ul class="lesson-phrases__list">
       {{ range .ByDate.Reverse }}
-      <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> · {{ len .Params.sentences }} sentences</li>
+      <li>
+        {{ with .Resources.GetMatch "featured.*" }}{{ $t := .Resize "360x q80" }}<img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
+        <span><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a><br>{{ len .Params.sentences }} sentences</span>
+      </li>
       {{ end }}
     </ul>
     {{ end }}

@@ -3,6 +3,7 @@ title: 'Shami: convince me!'
 date: '2026-12-06'
 variety: shami
 description: 10 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A stray kitten looks up at a man in striped pyjamas
 audioSource: tts
 sentences:
 - ar: اقنعني اصحى الساعة خمسة الصبح كل يوم

@@ -3,6 +3,7 @@ title: 'Shami: perfectionism and knowing the limit'
 date: '2026-12-21'
 variety: shami
 description: 25 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A panicked man keeps pouring coffee into an overflowing cup
 audioSource: tts
 sentences:
 - ar: بالعادة ما بجاوبهم، بس هلأ رح أجاوب.

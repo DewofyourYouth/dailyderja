@@ -3,6 +3,7 @@ title: 'Shami: Shabbat, routine and perfectionism'
 date: '2026-12-17'
 variety: shami
 description: 7 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A sweating baker measures rows of perfect cookies
 audioSource: tts
 sentences:
 - ar: يوم السبت بنقعد مع كل العيلة.
