@@ -3,6 +3,7 @@ title: 'Shami: giving advice and building habits'
 date: '2026-12-20'
 variety: shami
 description: 23 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A man in pyjamas lifts two tiny dumbbells while his cat watches
 audioSource: tts
 sentences:
 - ar: أنا صايم اليوم.

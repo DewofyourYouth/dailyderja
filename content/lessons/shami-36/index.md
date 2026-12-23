@@ -3,6 +3,7 @@ title: 'Shami: lateness, lying and social media'
 date: '2026-11-29'
 variety: shami
 description: 39 everyday sentences with translation and audio, from my own lessons.
+coverAlt: An early father waits on his suitcase while his son runs in late
 audioSource: tts
 sentences:
 - ar: بلّشت شغلك الجديد؟

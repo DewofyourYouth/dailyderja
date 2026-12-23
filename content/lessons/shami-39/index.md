@@ -3,6 +3,7 @@ title: 'Shami: what I meant to do, and holidays'
 date: '2026-12-07'
 variety: shami
 description: 16 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A man asleep on the sofa hugging a broom while the kids sneak past with toys
 audioSource: tts
 sentences:
 - ar: أنا مش لغوية.

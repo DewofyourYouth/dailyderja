@@ -4940,7 +4940,9 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
    ================================ */
 .lesson-phrases h1 { margin-bottom: 0.75rem; }
 .lesson-phrases__list { list-style: none; padding: 0; margin: 0.75rem 0 2rem; }
-.lesson-phrases__list li { padding: 0.55rem 0; border-bottom: 1px solid rgba(159, 100, 41, 0.18); }
+.lesson-phrases__cover { width: 100%; height: auto; border-radius: 12px; margin: 0.75rem 0 1.25rem; }
+.lesson-phrases__list img { width: 132px; height: auto; flex: none; border-radius: 8px; margin: 0; }
+.lesson-phrases__list li { display: flex; align-items: center; gap: 0.9rem; padding: 0.55rem 0; border-bottom: 1px solid rgba(159, 100, 41, 0.18); }
 .lesson-phrases__list a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .lesson-phrases .example-card { scroll-margin-top: 6rem; }
 

@@ -3,6 +3,7 @@ title: 'Shami: plans, food and using things'
 date: '2026-11-30'
 variety: shami
 description: 17 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A mother serves different plates to two picky children
 audioSource: tts
 sentences:
 - ar: بكرا هي راح تروح عالشغل، وبعد ما تخلص راح تزور صاحبتها.

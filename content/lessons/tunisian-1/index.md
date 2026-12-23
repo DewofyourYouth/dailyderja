@@ -3,6 +3,7 @@ title: 'Tunisian: a perfect day, travel and habits'
 date: '2026-12-22'
 variety: tunisian
 description: 33 everyday sentences with translation and audio, from my own lessons.
+coverAlt: A dad does a card trick for his two laughing kids on a Tunisian beach
 audioSource: tts
 sentences:
 - ar: نحب نمشي للبنان.

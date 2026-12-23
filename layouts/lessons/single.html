@@ -4,6 +4,9 @@
 {{ define "main" }}
 <article class="lesson-phrases max-w-prose mx-auto" dir="ltr" lang="en">
   <p><a href="{{ "lessons/" | relLangURL }}">← All lesson phrases</a></p>
+  {{ with .Resources.GetMatch "featured.*" }}{{ $i := .Resize "1200x q80" }}
+  <img class="lesson-phrases__cover" src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.Params.coverAlt }}">
+  {{ end }}
   <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
   <div class="prose dark:prose-invert">{{ .Content }}</div>
   {{ partial "audio-source-note.html" . }}
