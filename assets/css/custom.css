@@ -4943,3 +4943,27 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 .lesson-phrases__list li { padding: 0.55rem 0; border-bottom: 1px solid rgba(159, 100, 41, 0.18); }
 .lesson-phrases__list a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .lesson-phrases .example-card { scroll-margin-top: 6rem; }
+
+/* Matching colours: an Arabic chunk and its English share one (same palette as the Anki cards) */
+.lp-c { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-skip-ink: none; }
+.example-card__en .lp-c { text-underline-offset: 4px; }
+.lp-c1 { color: #2563eb; }
+.lp-c2 { color: #dc2626; }
+.lp-c3 { color: #047857; }
+.lp-c4 { color: #c2410c; }
+.lp-c5 { color: #7c3aed; }
+.lp-c6 { color: #be185d; }
+.lp-c7 { color: #0e7490; }
+.lp-c8 { color: #4d7c0f; }
+.dark .lp-c1 { color: #7aa7ff; }
+.dark .lp-c2 { color: #ff7b7b; }
+.dark .lp-c3 { color: #4fd1a5; }
+.dark .lp-c4 { color: #ffa24d; }
+.dark .lp-c5 { color: #b79bff; }
+.dark .lp-c6 { color: #ff85bf; }
+.dark .lp-c7 { color: #5ccfe6; }
+.dark .lp-c8 { color: #a3d65c; }
+.lesson-phrases .example-card__ar { line-height: 1.9; }
+.lp-words { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 0; padding: 0; }
+.lp-words li { display: flex; align-items: baseline; gap: 0.45rem; padding: 0.15rem 0.65rem; border-radius: 10px; background: color-mix(in srgb, var(--ex-gold) 12%, transparent); font-size: 0.92rem; color: var(--ex-ink-soft); }
+.lp-words bdi { font-family: "Zain", system-ui, sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--ex-ink); }
