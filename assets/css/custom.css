@@ -4934,3 +4934,12 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 @media (prefers-reduced-motion: reduce) {
   .dd-story-btn { transition: none; }
 }
+
+/* ================================
+   Lesson phrases (/lessons/)
+   ================================ */
+.lesson-phrases h1 { margin-bottom: 0.75rem; }
+.lesson-phrases__list { list-style: none; padding: 0; margin: 0.75rem 0 2rem; }
+.lesson-phrases__list li { padding: 0.55rem 0; border-bottom: 1px solid rgba(159, 100, 41, 0.18); }
+.lesson-phrases__list a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.lesson-phrases .example-card { scroll-margin-top: 6rem; }
