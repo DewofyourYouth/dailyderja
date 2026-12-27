@@ -31,6 +31,10 @@ recommend:
     why: "The earlier side-by-side of ten everyday words, with audio in both dialects and a video."
   - slug: pivot-to-shami
     why: "Why the site switched from Tunisian to Shami, which is where this tug-of-war between the two dialects started."
+  - slug: dammo-khafif
+    why: "Another Shami expression to take apart: «دمّه خفيف», light blood, is how you say someone is fun to be around."
+  - slug: il-ird-b-ein-immo-ghazal
+    why: "A Shami proverb in the same format: «القرد بعين أمّه غزال», to his mother, the monkey is a gazelle."
 postLang: ar
 audioSource: tts
 cssclasses:
@@ -133,3 +137,13 @@ cssclasses:
 | ضلّ شوي                    | /dˤall ˈʃway/                          | There's a little left (Tunisian: «مازال شويّة»)                               |
 | برشا ما شفتكش              | /ˈbarʃa ma ʃuftekʃ/                    | Tunisian: long time no see (Shami: «من زمان ما شفتك»)                         |
 | كأنك نازل من القمر          | /kaˈʔinnak ˈnaːzil min ilˈʔamar/       | As if you'd dropped from the moon: what a Shami speaker's face says at «لاباس» |
+
+{{< ltr >}}
+## Related diary readings
+
+Two entries about holiday stress, one in each dialect, and a third with an expression that both dialects share:
+
+- [The Holiday Blues](/blog/holiday-blues/) (Tunisian): look for برشة, توا and باش.
+- [Guilt, Maturity, and Loving Well](/blog/guilt-maturity-and-loving-well/) (Shami): look for كتير, عشان and بس.
+- [Quality Time With My Son](/blog/son-connection/) (Tunisian): includes خمسة و خميس, with the Shami version next to it.
+{{</ ltr >}}

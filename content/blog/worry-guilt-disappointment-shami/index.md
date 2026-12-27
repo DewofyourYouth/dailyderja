@@ -1,7 +1,7 @@
 ---
 title: "Worry, Guilt, and Disappointment in Shami: Notes From My Diary"
-seoTitle: "How to Talk About Worry, Guilt & Disappointment in Shami Arabic"
-description: "Shami Arabic for worry, guilt, and letting people down — أشيل هم، أحس بالذنب، خيّب أمل، بعذّب حالي — with short examples, from a learner's diary entry."
+seoTitle: 'Guilt in Arabic (أحس بالذنب): Worry & Disappointment in Shami'
+description: 'How to say "I feel guilty," "don''t worry" and "I was disappointed" in Levantine (Shami) Arabic: أحس بالذنب، لا تشيل هم، خاب أملي. Meanings, examples and audio.'
 summary: "The phrases I used to write about holiday guilt — أشيل هم، أحس بالذنب، خيّب أمل — pulled out into one place, with short examples."
 date: 2026-09-30T20:00:00+03:00
 draft: false

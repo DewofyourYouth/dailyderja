@@ -4,6 +4,13 @@ GA4 property: `G-Z4E3K7B8ZR` (set in `hugo.yaml`). The tag only loads in product
 builds (`hugo.IsProduction` in `layouts/partials/head.html`), so `hugo server` and
 `--environment development` builds send nothing.
 
+In the browser, `layouts/partials/analytics/ga.html` also requires the live hostname
+(`dailyderja.com`), so production builds opened on localhost or a preview domain send nothing.
+
+**Keeping your own visits out:** open `https://dailyderja.com/?notrack=1` once in each browser.
+It sets `ga_opt_out` in that browser's localStorage and GA4 never loads there again, whatever
+your IP is. `/?notrack=0` undoes it. It's per browser and per site, and clearing site data removes it.
+
 Every custom event is sent with `gtag("event", …)` from site JS. No email addresses,
 form contents, or other personal data are sent — only paths, file names, and fixed labels.
 

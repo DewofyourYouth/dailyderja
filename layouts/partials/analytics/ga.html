@@ -1,0 +1,29 @@
+{{/* GA4, overriding Blowfish's analytics/ga.html. head.html already limits this to
+     production builds. In the browser it also needs the live hostname (never localhost
+     or a preview domain) and no opt-out.
+     Opt out:  visit /?notrack=1 once per browser. Opt back in: /?notrack=0.
+     When it's skipped, window.gtag is never defined, so the custom events stay quiet too. */}}
+<script>
+  (function () {
+    var KEY = "ga_opt_out";
+    var LIVE_HOSTS = ["dailyderja.com", "www.dailyderja.com"];
+    var notrack = new URLSearchParams(location.search).get("notrack");
+    var optedOut = notrack === "1";
+    try {
+      if (notrack === "1") localStorage.setItem(KEY, "1");
+      if (notrack === "0") localStorage.removeItem(KEY);
+      optedOut = optedOut || localStorage.getItem(KEY) === "1";
+    } catch (e) {}
+    if (optedOut || LIVE_HOSTS.indexOf(location.hostname) === -1) return;
+
+    var id = "{{ site.Config.Services.GoogleAnalytics.ID }}";
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", id);
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+    document.head.appendChild(s);
+  })();
+</script>

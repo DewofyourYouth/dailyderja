@@ -1,7 +1,7 @@
 ---
 title: To His Mother, the Monkey Is a Gazelle
-seoTitle: "«القرد بعين أمه غزال»: A Shami Arabic Proverb"
-description: "What the Levantine proverb «القرد بعين أمه غزال» (to his mother, the monkey is a gazelle) means, when to say it, and example sentences with IPA."
+seoTitle: 'Il-Ird b-Ein Immo Ghazal (القرد بعين أمه غزال) Meaning'
+description: 'The Arabic proverb "il-ird b-ein immo ghazal" (القرد بعين أمه غزال) means "to his mother, the monkey is a gazelle." When to say it, with examples, IPA and audio.'
 summary: "«القرد بعين أمّه غزال»: the Shami way to say love is blind, especially a parent's. Meaning, tone and examples."
 date: 2026-10-11T12:00:00+03:00
 tags:
@@ -25,6 +25,13 @@ postLang: ar
 audioSource: tts
 cssclasses:
   - arabic-note
+recommend:
+  - slug: dammo-khafif
+    why: "Another Shami expression to take apart: «دمّه خفيف», light blood, is how you say someone is fun to be around."
+  - slug: ballit-il-bahr
+    why: "Another everyday Shami expression with a literal meaning you would never guess: «روح بلّط البحر», go pave the sea."
+  - slug: code-switching-small-words
+    why: "The small words that differ between Shami and Tunisian, sorted by type: question words, time words, connectors and false friends, with audio."
 ---
 
 ## خاطِرة

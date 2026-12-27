@@ -30,6 +30,10 @@ recommend:
     why: "Why I switched from Tunisian to Shami in the first place, and why the Tunisian posts stayed online as an archive."
   - slug: letter-park
     why: "A Tunisian archive entry whose opening lines use برشة, توّا, and باهية — words from the table above, in a real paragraph instead of a list."
+  - slug: code-switching-small-words
+    why: "The small words that differ between Shami and Tunisian, sorted by type: question words, time words, connectors and false friends, with audio."
+  - slug: ballit-il-bahr
+    why: "Another everyday Shami expression with a literal meaning you would never guess: «روح بلّط البحر», go pave the sea."
 audioSource: tts
 ---
 
@@ -62,3 +66,9 @@ class="yt-embed" >}}
 {{< compare en="sentence packing" tn="شنبّيك / شنحوّلك" sh="شو بدّك / شو بدّي أحوّلك" tnAudio="/audio/shanbiik.mp3" shAudio="/audio/shu-biddak.mp3" note="Tunisian compresses full sentences into one word." >}}
 {{< compare en="want vs love" tn="نحبّ" sh="بدي (want) / بحبّ (love)" tnAudio="/audio/nhebb.mp3" shAudio="/audio/bidi-bhebb.mp3" note="Tunisian uses one verb for both; Levantine separates them." >}}
 {{< /cheatsheet >}}
+
+## Related diary readings
+
+- [My Morning Routine](/blog/daily-routine/) (Shami): a short entry built around فاق, "to wake up," with the Shami and Tunisian pronunciations side by side.
+- [Baking For Shabbat](/blog/shabbos-baking/) (Tunisian): braided babka, step by step, with photos and audio for the vocabulary.
+- [Learning Arabic Takes Time](/blog/learning-arabic-takes-time/) (Shami): a year in and still slow. Watch for كتير.
