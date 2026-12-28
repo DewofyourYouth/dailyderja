@@ -47,6 +47,10 @@
     <p class="corr-posts">Some came from my blog posts:
       {{ range $n, $slug := . }}{{ with site.GetPage (printf "/blog/%s" $slug) }}{{ if $n }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}.</p>
     {{ end }}
+    {{ range $key, $t := site.Data.tutors }}
+    {{ $n := 0 }}{{ range $rules }}{{ $n = add $n (len (where .items "tutor" $key)) }}{{ end }}
+    {{ if $n }}{{ with $t }}<p class="corr-posts"><a href="{{ .url }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on italki (referral link), caught {{ $n }} of these.</p>{{ end }}{{ end }}
+    {{ end }}
     <div class="corr-tools">
       <button type="button" class="corr-all" id="corr-all" aria-pressed="false" hidden>Test yourself: hide the answers</button>
       {{ partial "audio-source-note.html" . }}

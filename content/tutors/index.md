@@ -12,7 +12,9 @@ keywords:
   - preply arabic tutor
 ---
 
-These are the tutors I’d recommend to a friend. Short list, high signal.
+These are the tutors I’d recommend to a friend. I’ve taken lessons with all of them, so here’s who suits what.
+
+This is only my experience. A lot of how a lesson goes comes from the student, not the teacher: these lessons went the way they did partly because of what I needed and asked for. They’re all probably more flexible than I make them sound, so tell them what you want.
 
 I’ll keep adding to this over time, but I’d rather publish a useful shortlist now than wait for “perfect.”
 
@@ -32,8 +34,24 @@ My #1 Tunisian tutor pick. She’s encouraging, organized, and very responsive t
 
 ## Levantine Arabic (Shami)
 
+{{< tutor name="Hadil" dialect="shami" platform="italki" url="https://www.italki.com/en/i/reft/AaAcEbE/6aFDGE/arabic?hl=en&utm_medium=share_teacher&utm_source=copylink_share" >}}
+**Good for:** you know plenty of words, but your verbs fall apart when you speak. That was me. She could be a good choice for a total beginner too, since she builds things up step by step.
+
+**How she teaches:** one thing at a time. With me she did the present tense, then the future, then the past, each with lots of short sentences and pictures to describe. She corrects the recordings and blog posts I make between lessons, and brings my old mistakes back later to see if I can fix them. Lately we’ve also worked through a podcast and connecting words.
+
+**Get the most from it:** send her something you wrote or recorded before the lesson, and tell her what you want to work on. I sent her notes, and she built the next lesson around them.
+
+**Dialect:** Palestinian and Jordanian.
+{{< /tutor >}}
+
 {{< tutor name="Sereen" dialect="shami" platform="italki" location="Gaza" url="https://www.italki.com/en/i/reft/AaAcEbE/6bdfFc/arabic?hl=en&utm_medium=share_teacher&utm_source=copylink_share" >}}
-My go-to for Levantine Arabic — I'd recommend her without hesitation. She’s from Gaza with a great teaching style: patient, clear, and really good at giving feedback. She is very good at reviewing what you've learnt and building on it. I’ve learned a lot from her and always look forward to our sessions. She has also helped a lot with my pronunciation and accent, which is a big part of learning a dialect.
+**Good for:** talking about your own life, and working on your accent.
+
+**How she teaches:** through conversation. We’d talk about holidays, family or what broke in the house, and she’d type the words and sentences I was missing into the chat as we went. She’s patient and clear, reviews what you’ve learned and builds on it, and helped me a lot with pronunciation.
+
+**Get the most from it:** come with something to talk about, and save the chat afterwards. It’s your vocabulary list.
+
+**Dialect:** Palestinian, from Gaza. I’m not taking lessons with her at the moment, but I learned a lot from her.
 {{< /tutor >}}
 
 

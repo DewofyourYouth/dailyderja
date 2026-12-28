@@ -10,6 +10,7 @@
     ar: فكرت كتير في شغلي الجديد.
     wrong: فكرت كتير على
     type: Prepositions
+    tutor: hadil
     why: “To think about” is فكّر في, not على.
     n: 97
     native: false
@@ -30,6 +31,7 @@
     ar: استعملته
     wrong: استعملت فيها
     type: Prepositions
+    tutor: hadil
     why: 'This verb takes no preposition. “It” goes straight onto the end: استعملته.'
     n: 75
     native: false
@@ -50,6 +52,7 @@
     ar: البنات بيستمتعوا بالأفلام الرومانسية.
     wrong: بيستمتعوا الأفلام
     type: Prepositions
+    tutor: hadil
     why: “To enjoy” is استمتع بـ. English has no preposition here, but Arabic needs one.
     n: 55
     native: false
@@ -60,6 +63,7 @@
     ar: أنا بدي أروح على الأردن كمان.
     wrong: أروح للأردن
     type: Prepositions
+    tutor: hadil
     why: For going to a country, my tutor uses على, not لـ.
     n: 56
     native: false
@@ -90,6 +94,7 @@
     ar: بيروح بالباص
     wrong: بيروح الباص
     type: Prepositions
+    tutor: hadil
     why: 'Transport takes بـ: بالباص is “by bus”.'
     n: 28
     native: false
@@ -115,6 +120,7 @@
     ar: ممكن ننسى كيف نفكر بدونه.
     wrong: بدونها
     type: Gender agreement
+    tutor: hadil
     why: الذكاء (intelligence) is masculine, so “without it” is بدونه, not بدونها.
     n: 95
     native: false
@@ -155,6 +161,7 @@
     ar: شركة أمريكية
     wrong: شركة أمريكي
     type: Gender agreement
+    tutor: hadil
     why: شركة is feminine, so the adjective takes ة.
     n: 25
     native: false
@@ -200,6 +207,7 @@
     ar: في سببين.
     wrong: سببتين
     type: Numbers
+    tutor: hadil
     why: سبب has no ة, so “two reasons” is سببين. The ت only appears when the word ends in ة.
     n: 96
     native: false
@@ -240,6 +248,7 @@
     ar: 3 سنين
     wrong: 3 سنة
     type: Numbers
+    tutor: hadil
     why: 'After 3 to 10 the noun is plural: سنين, not سنة.'
     n: 26
     native: false
@@ -250,6 +259,7 @@
     ar: 10 سنين
     wrong: 10 سنة
     type: Numbers
+    tutor: hadil
     why: 10 still takes the plural, سنين. The singular starts again at 11.
     n: 27
     native: false
@@ -331,6 +341,7 @@
     ar: راح أسافر
     wrong: راح سافرت
     type: No b- after another verb
+    tutor: hadil
     why: After راح comes the present verb without بـ. سافرت is the past, “I travelled”.
     n: 70
     native: false
@@ -341,6 +352,7 @@
     ar: راح نشتري أثاث جديد
     wrong: راح بنشتري
     type: No b- after another verb
+    tutor: hadil
     why: 'After راح, the verb drops its بـ: نشتري, not بنشتري.'
     n: 71
     native: false
@@ -351,6 +363,7 @@
     ar: راح تزور صاحبتها
     wrong: راح بتزور
     type: No b- after another verb
+    tutor: hadil
     why: 'After راح, the verb drops its بـ: تزور, not بتزور.'
     n: 72
     native: false
@@ -361,6 +374,7 @@
     ar: رح أتعلم
     wrong: راح بتعلم
     type: No b- after another verb
+    tutor: hadil
     why: 'After رح, the verb drops its بـ: أتعلم, not بتعلم.'
     n: 54
     native: false
@@ -431,6 +445,7 @@
     ar: ودّينا
     wrong: ودّيتنا
     type: Past tense
+    tutor: hadil
     why: '“We” in the past ends in ـنا: ودّينا. The extra ت belongs to “I” and “you”.'
     n: 78
     native: false
@@ -441,6 +456,7 @@
     ar: هن أكلن
     wrong: هن بتأكلوا
     type: Past tense
+    tutor: hadil
     why: 'I used the present. “They ate”, for women, is the past verb with ـن: أكلن.'
     n: 73
     native: false
@@ -451,6 +467,7 @@
     ar: هم اتدربوا
     wrong: هم يتدربوا
     type: Past tense
+    tutor: hadil
     why: 'The past only has an ending: اتدربوا. The يـ in front makes it present.'
     n: 74
     native: false
@@ -476,6 +493,7 @@
     ar: لأنهم
     wrong: لأنه هم
     type: Connecting words
+    tutor: hadil
     why: '“They” is an ending here, not a separate word. It goes onto لأن: لأنهم.'
     n: 99
     native: false
@@ -486,6 +504,7 @@
     ar: بعد السابع من أكتوبر والحرب اللي صارت
     wrong: بعد السابع من أكتوبر والحرب اللي صارت بعده
     type: Connecting words
+    tutor: hadil
     why: The و already links the war to October 7th, so بعده (“after it”) says it twice.
     post: learning-arabic-unteach-fear
     n: 87
@@ -497,6 +516,7 @@
     ar: بيشوفوا إنه العرب بشر زينا، وبيفهموا إنه مش كل عربي حدا لازم نخاف منه
     wrong: بيشوفوا إنه العرب بشر زينا. بيفهموا إنه…
     type: Connecting words
+    tutor: hadil
     why: 'Arabic wants a joining word between these two sentences: و, or وكمان, before بيفهموا.'
     post: learning-arabic-unteach-fear
     n: 88
@@ -548,6 +568,7 @@
     ar: يا رب تتحسن الأمور عن قريب.
     wrong: يا رب قريب تتحسن الأمور
     type: Word order
+    tutor: hadil
     why: “Soon” is عن قريب, and it goes at the end here. قريب alone usually means “near”.
     post: hanukkah-sleep-new-job
     n: 98
@@ -559,6 +580,7 @@
     ar: كل العيلة انبسطنا مع بعض
     wrong: انبسطنا مع بعض كل العيلة
     type: Word order
+    tutor: hadil
     why: “The whole family” comes first. انبسطنا مع كل العيلة works too.
     post: hanukkah-sleep-new-job
     n: 100
@@ -575,6 +597,7 @@
     ar: أنا مش عالم لغة
     wrong: أنا مش لينغويست
     type: Wrong word
+    tutor: hadil
     why: 'Arabic has its own word for it: عالم لغة, a scholar of language.'
     post: judeo-arabic-language-or-dialect
     n: 101
@@ -618,6 +641,7 @@
     ar: رح نرتّب
     wrong: رح ننظّف
     type: Wrong word
+    tutor: hadil
     why: Tidying, or putting things away, is رتّب. نظّف is to clean.
     oops: We'll scrub the toys
     n: 79
@@ -629,6 +653,7 @@
     ar: نظارة شمسية
     wrong: شمسية
     type: Wrong word
+    tutor: hadil
     why: شمسية alone is an umbrella. Sunglasses need نظارة in front.
     oops: an umbrella
     star: true
@@ -664,6 +689,7 @@
     ar: أهلي
     wrong: أحفادي
     type: Wrong word
+    tutor: hadil
     why: أهل is parents, or family. أحفاد is grandchildren.
     oops: my grandchildren
     star: true
@@ -686,6 +712,7 @@
     ar: شوفان
     wrong: شعير
     type: Wrong word
+    tutor: hadil
     why: Oats are شوفان. شعير is barley.
     oops: barley
     n: 30
@@ -817,6 +844,7 @@
     ar: الدنيا مشمسة
     wrong: كان شمسي
     type: Wrong form of the word
+    tutor: hadil
     why: “Sunny” is مشمسة. It describes الدنيا, “the world”, which is how you talk about the weather.
     n: 77
     native: false
@@ -837,6 +865,7 @@
     ar: قصيدة
     wrong: قصيد
     type: Wrong form of the word
+    tutor: hadil
     why: One poem is قصيدة, with ة at the end.
     n: 51
     native: false
@@ -847,6 +876,7 @@
     ar: حساب بنك
     wrong: حساب بنكي
     type: Wrong form of the word
+    tutor: hadil
     why: It’s two nouns side by side, “account” and “bank”. I turned بنك into an adjective.
     n: 53
     native: false
@@ -935,6 +965,7 @@
     ar: بالمشي
     wrong: ماشي
     type: Words that sound alike
+    tutor: hadil
     why: مشي, with a short a, is walking. ماشي, with a long a, is “okay”.
     oops: okay
     n: 57
@@ -946,6 +977,7 @@
     ar: اللغات السامية
     wrong: اللغة الشامية
     type: Words that sound alike
+    tutor: hadil
     why: السامية, with س, is Semitic. الشامية, with ش, is Levantine.
     post: aramaic-video
     oops: the Levantine language
@@ -958,6 +990,7 @@
     ar: من خلال
     wrong: من هلال
     type: Words that sound alike
+    tutor: hadil
     why: خلال, with خ, is in “through”. هلال, with ه, is a crescent moon.
     post: aramaic-video
     oops: from a crescent moon
@@ -971,6 +1004,7 @@
     ar: أضواء
     wrong: دورات
     type: Words that sound alike
+    tutor: hadil
     why: أضواء is the plural of ضو, “light”. دورات are courses.
     oops: courses
     n: 49
@@ -982,6 +1016,7 @@
     ar: بفتح الشباك.
     wrong: بفتح الشبك
     type: Words that sound alike
+    tutor: hadil
     why: شبّاك has a long a. I cut it short.
     n: 50
     native: false
@@ -992,6 +1027,7 @@
     ar: جبال الألب
     wrong: الألبس
     type: Words that sound alike
+    tutor: hadil
     why: 'Arabic doesn’t keep the English “s”: الألب.'
     n: 52
     native: false
@@ -1055,6 +1091,7 @@
     ar: اجتماع
     wrong: اجتماعي
     type: Words that sound alike
+    tutor: hadil
     why: اجتماع is a meeting. With ـي at the end it means “social”.
     oops: sociable
     n: 29

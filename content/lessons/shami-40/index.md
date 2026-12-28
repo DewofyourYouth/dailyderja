@@ -240,6 +240,7 @@ sentences:
   - - .
     - 0
   audio: /audio/lessons/bashuf-it-tarafein.mp3
+tutor: hadil
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.
