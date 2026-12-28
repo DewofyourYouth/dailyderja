@@ -15,7 +15,7 @@ form contents, or other personal data are sent — only paths, file names, and f
 | `ebook_download` | The download button on `/welcome/` is clicked (any link with `data-download`). One per click. | `file_name` (`everyday-shami-sample`), `link_url`, `event_label`, `event_category` = `newsletter` | `layouts/partials/extend-footer.html` |
 | `file_download` | **Not sent by site code.** GA4 enhanced measurement may also log the same PDF click. It's a second view of the same download; count `ebook_download`. | GA4 built-ins (`file_name`, `link_url`, …) | GA4 enhanced measurement |
 | `channel_click` | WhatsApp / Telegram / Discord link in a signup card clicked. | `channel`, `channel_location` | `layouts/partials/extend-footer.html` |
-| `audio_play` | A pronunciation clip starts playing (each press of play, including after a pause). | `audio_file`, `page_path` | `layouts/partials/audio-pron.html`, `/start/` taste card |
+| `audio_play` | A pronunciation clip starts playing (each press of play, including after a pause). | `audio_file`, `page_path` | `assets/js/audio-pron.js`, `/start/` taste card |
 | `tutor_page_click` | Any link to `/tutors/` clicked (nav, vocab-table CTA, learn page). | `cta_source`, `link_text`, `link_url` | `assets/js/tutor-cta.js` |
 | `tutor_platform_click` | Link to a tutoring platform (italki, Preply…) clicked, on **any** page (only `/tutors/` before 2026-12-28). Use the page path for where, `link_text` for which tutor. | `platform`, `tutor` (from `data-tutor`), `link_text`, `link_url` | `assets/js/tutor-cta.js` |
 | `community_click` | `.jc-btn` community button clicked (only if a page renders one). | `platform`, `link_url`, `page_path` | `assets/js/community-cta.js` |

@@ -1,12 +1,11 @@
 {{/*
   Reusable pronunciation control — a compact gold play/pause "coin".
-  Self-contained (no Plyr dependency); renders ONLY when the static file exists,
+  Played by assets/js/audio-pron.js (no Plyr dependency); renders ONLY when the static file exists,
   so `audio="/audio/x.mp3"` can be set before the recording is in place.
 
   {{ partial "audio-pron.html" (dict "src" $audio "page" .Page "label" "صار") }}
 */}}
 {{- $src := .src -}}
-{{- $page := .page -}}
 {{- $label := .label -}}
 {{- $text := .text -}}
 {{- $exists := false -}}
@@ -22,53 +21,4 @@
   {{- with $text }}<span class="dd-aud__text" dir="rtl" lang="ar">{{ . }}</span>{{ end -}}
   <audio class="dd-aud__el" preload="none"><source src="{{ $src | relURL }}" type="audio/mpeg"></audio>
 </span>
-{{- if and $page (not ($page.Scratch.Get "ddAudJS")) -}}
-{{- $page.Scratch.Set "ddAudJS" true -}}
-<script>
-(function () {
-  if (window.__ddAud) return;
-  window.__ddAud = true;
-  function stopOthers(except) {
-    document.querySelectorAll('.dd-aud__el').forEach(function (a) { if (a !== except) a.pause(); });
-    document.querySelectorAll('.dd-aud.is-playing').forEach(function (b) {
-      if (!except || b.closest('.dd-aud-wrap') !== except.closest('.dd-aud-wrap')) {
-        b.classList.remove('is-playing'); b.setAttribute('aria-pressed', 'false');
-      }
-    });
-  }
-  document.addEventListener('click', function (e) {
-    var btn = e.target.closest('.dd-aud');
-    if (!btn) return;
-    var wrap = btn.closest('.dd-aud-wrap');
-    var audio = wrap && wrap.querySelector('.dd-aud__el');
-    if (!audio) return;
-    if (audio.paused) {
-      stopOthers(audio);
-      if (typeof window.gtag === 'function') {
-        var src = (audio.querySelector('source') || {}).src || '';
-        window.gtag('event', 'audio_play', {
-          audio_file: src.split('/').pop(),
-          page_path: window.location.pathname
-        });
-      }
-      var p = audio.play();
-      if (p && p.catch) p.catch(function () {});
-      btn.classList.add('is-playing');
-      btn.setAttribute('aria-pressed', 'true');
-    } else {
-      audio.pause();
-      btn.classList.remove('is-playing');
-      btn.setAttribute('aria-pressed', 'false');
-    }
-  });
-  document.addEventListener('ended', function (e) {
-    var el = e.target;
-    if (!el.classList || !el.classList.contains('dd-aud__el')) return;
-    var wrap = el.closest('.dd-aud-wrap');
-    var btn = wrap && wrap.querySelector('.dd-aud');
-    if (btn) { btn.classList.remove('is-playing'); btn.setAttribute('aria-pressed', 'false'); }
-  }, true);
-})();
-</script>
-{{- end -}}
 {{- end -}}
