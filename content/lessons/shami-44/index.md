@@ -45,6 +45,7 @@ sentences:
 - ar: ما بعرف ليش.
   en: I don't know why.
   audio: /audio/lessons/dec28-dont-know-why.mp3
+tutor: hadil
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps.

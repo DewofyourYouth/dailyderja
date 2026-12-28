@@ -3243,6 +3243,7 @@ a.dialect-badge:focus-visible {
 }
 .tutor-card__tag + span::before { content: none; }
 
+.tutor-card .tutor-card__body p + p { margin-top: 0.65rem; }
 .tutor-card__body {
   margin: 1rem 0 0;
   font-family: var(--font-body);
@@ -4938,6 +4939,9 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 /* ================================
    Lesson phrases (/lessons/)
    ================================ */
+.lesson-phrases__credit { margin: 0.9rem 0; font-size: 1rem; color: var(--color-text-500, #6a5836); }
+.dark .lesson-phrases__credit { color: #cbb68d; }
+.lesson-phrases__credit a { text-decoration: underline; text-underline-offset: 3px; }
 .lesson-phrases h1 { margin-bottom: 0.75rem; }
 .lesson-phrases__list { list-style: none; padding: 0; margin: 0.75rem 0 2rem; }
 .lesson-phrases__cover { width: 100%; height: auto; border-radius: 12px; margin: 0.75rem 0 1.25rem; }

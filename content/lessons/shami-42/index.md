@@ -1241,6 +1241,7 @@ sentences:
   - - إيجابي · إيجابية
     - positive
   audio: /audio/lessons/has-negative-and-positive-effects.mp3
+tutor: hadil
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.
