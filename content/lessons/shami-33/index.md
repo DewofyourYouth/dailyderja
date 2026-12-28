@@ -1,0 +1,1080 @@
+---
+title: 'Shami: money, love and success'
+date: '2026-11-15'
+variety: shami
+description: 23 everyday sentences with translation and audio, from my own lessons.
+coverAlt: ''
+audioSource: tts
+sentences:
+- ar: النجاح بالنسبة إلي بتغيّر، لأنه الهدف بتغيّر
+  en: For me, success changes, because the goal changes
+  ar_chunks:
+  - - النجاح
+    - 1
+  - - ' '
+    - 0
+  - - بالنسبة إلي
+    - 2
+  - - ' '
+    - 0
+  - - بتغيّر
+    - 3
+  - - '، '
+    - 0
+  - - لأنه
+    - 4
+  - - ' '
+    - 0
+  - - الهدف
+    - 5
+  - - ' '
+    - 0
+  - - بتغيّر
+    - 6
+  en_chunks:
+  - - For me
+    - 2
+  - - ', '
+    - 0
+  - - success
+    - 1
+  - - ' '
+    - 0
+  - - changes
+    - 3
+  - - ', '
+    - 0
+  - - because
+    - 4
+  - - ' '
+    - 0
+  - - the goal
+    - 5
+  - - ' '
+    - 0
+  - - changes
+    - 6
+  audio: /audio/lessons/success-changes-goal-changes.mp3
+- ar: كيف بتشوف النجاح؟ إيش النجاح بالنسبة إلك؟
+  en: How do you see success? What is success for you?
+  ar_chunks:
+  - - كيف
+    - 1
+  - - ' '
+    - 0
+  - - بتشوف
+    - 2
+  - - ' '
+    - 0
+  - - النجاح
+    - 3
+  - - '؟ '
+    - 0
+  - - إيش
+    - 4
+  - - ' '
+    - 0
+  - - النجاح
+    - 5
+  - - ' '
+    - 0
+  - - بالنسبة إلك
+    - 6
+  - - ؟
+    - 0
+  en_chunks:
+  - - How
+    - 1
+  - - ' '
+    - 0
+  - - do you see
+    - 2
+  - - ' '
+    - 0
+  - - success
+    - 3
+  - - '? '
+    - 0
+  - - What is
+    - 4
+  - - ' '
+    - 0
+  - - success
+    - 5
+  - - ' '
+    - 0
+  - - for you
+    - 6
+  - - '?'
+    - 0
+  audio: /audio/lessons/how-see-success.mp3
+- ar: ممكن جزء من النجاح المصاري
+  en: Maybe money is part of success
+  ar_chunks:
+  - - ممكن
+    - 1
+  - - ' '
+    - 0
+  - - جزء من
+    - 2
+  - - ' '
+    - 0
+  - - النجاح
+    - 3
+  - - ' '
+    - 0
+  - - المصاري
+    - 4
+  en_chunks:
+  - - Maybe
+    - 1
+  - - ' '
+    - 0
+  - - money
+    - 4
+  - - ' is '
+    - 0
+  - - part of
+    - 2
+  - - ' '
+    - 0
+  - - success
+    - 3
+  audio: /audio/lessons/money-part-of-success.mp3
+- ar: كلهم ممكن جزء من النجاح، عشان تكون ناجح تحتاجهم كلهم
+  en: They can all be part of success. To be successful you need all of them
+  ar_chunks:
+  - - كلهم
+    - 1
+  - - ' '
+    - 0
+  - - ممكن
+    - 2
+  - - ' '
+    - 0
+  - - جزء من
+    - 3
+  - - ' '
+    - 0
+  - - النجاح
+    - 4
+  - - '، '
+    - 0
+  - - عشان تكون
+    - 5
+  - - ' '
+    - 0
+  - - ناجح
+    - 6
+  - - ' '
+    - 0
+  - - تحتاجهم كلهم
+    - 7
+  en_chunks:
+  - - They
+    - 1
+  - - ' '
+    - 0
+  - - can
+    - 2
+  - - ' '
+    - 0
+  - - all
+    - 1
+  - - ' be '
+    - 0
+  - - part of
+    - 3
+  - - ' '
+    - 0
+  - - success
+    - 4
+  - - '. '
+    - 0
+  - - To be
+    - 5
+  - - ' '
+    - 0
+  - - successful
+    - 6
+  - - ' '
+    - 0
+  - - you need all of them
+    - 7
+  audio: /audio/lessons/need-them-all-to-succeed.mp3
+- ar: برأيك ممكن يكون في حرية بدون أمان؟
+  en: In your opinion, can there be freedom without security?
+  ar_chunks:
+  - - برأيك
+    - 1
+  - - ' '
+    - 0
+  - - ممكن
+    - 2
+  - - ' '
+    - 0
+  - - يكون في
+    - 3
+  - - ' '
+    - 0
+  - - حرية
+    - 4
+  - - ' '
+    - 0
+  - - بدون
+    - 5
+  - - ' '
+    - 0
+  - - أمان
+    - 6
+  - - ؟
+    - 0
+  en_chunks:
+  - - In your opinion
+    - 1
+  - - ', '
+    - 0
+  - - can
+    - 2
+  - - ' '
+    - 0
+  - - there be
+    - 3
+  - - ' '
+    - 0
+  - - freedom
+    - 4
+  - - ' '
+    - 0
+  - - without
+    - 5
+  - - ' '
+    - 0
+  - - security
+    - 6
+  - - '?'
+    - 0
+  audio: /audio/lessons/freedom-without-security-q.mp3
+- ar: ممكن حرية بدون مصاري؟
+  en: Is freedom possible without money?
+  ar_chunks:
+  - - ممكن
+    - 1
+  - - ' '
+    - 0
+  - - حرية
+    - 2
+  - - ' '
+    - 0
+  - - بدون
+    - 3
+  - - ' '
+    - 0
+  - - مصاري
+    - 4
+  - - ؟
+    - 0
+  en_chunks:
+  - - Is
+    - 0
+  - - ' '
+    - 0
+  - - freedom
+    - 2
+  - - ' '
+    - 0
+  - - possible
+    - 1
+  - - ' '
+    - 0
+  - - without
+    - 3
+  - - ' '
+    - 0
+  - - money
+    - 4
+  - - '?'
+    - 0
+  audio: /audio/lessons/freedom-without-money-q.mp3
+- ar: ما في حرية بدون مصاري أبداً. لازم شوية مصاري.
+  en: There's no freedom at all without money. You need a bit of money.
+  ar_chunks:
+  - - ما في
+    - 1
+  - - ' '
+    - 0
+  - - حرية
+    - 2
+  - - ' '
+    - 0
+  - - بدون
+    - 3
+  - - ' '
+    - 0
+  - - مصاري
+    - 4
+  - - ' '
+    - 0
+  - - أبداً
+    - 5
+  - - '. '
+    - 0
+  - - لازم
+    - 6
+  - - ' '
+    - 0
+  - - شوية مصاري
+    - 7
+  - - .
+    - 0
+  en_chunks:
+  - - There's no
+    - 1
+  - - ' '
+    - 0
+  - - freedom
+    - 2
+  - - ' '
+    - 0
+  - - at all
+    - 5
+  - - ' '
+    - 0
+  - - without
+    - 3
+  - - ' '
+    - 0
+  - - money
+    - 4
+  - - '. '
+    - 0
+  - - You need
+    - 6
+  - - ' '
+    - 0
+  - - a bit of money
+    - 7
+  - - .
+    - 0
+  audio: /audio/lessons/no-freedom-without-money.mp3
+- ar: المصاري بتجيب السعادة أو الراحة؟
+  en: Does money bring happiness or comfort?
+  ar_chunks:
+  - - المصاري
+    - 1
+  - - ' '
+    - 0
+  - - بتجيب
+    - 2
+  - - ' '
+    - 0
+  - - السعادة
+    - 3
+  - - ' '
+    - 0
+  - - أو
+    - 4
+  - - ' '
+    - 0
+  - - الراحة
+    - 5
+  - - ؟
+    - 0
+  en_chunks:
+  - - Does
+    - 0
+  - - ' '
+    - 0
+  - - money
+    - 1
+  - - ' '
+    - 0
+  - - bring
+    - 2
+  - - ' '
+    - 0
+  - - happiness
+    - 3
+  - - ' '
+    - 0
+  - - or
+    - 4
+  - - ' '
+    - 0
+  - - comfort
+    - 5
+  - - '?'
+    - 0
+  audio: /audio/lessons/money-happiness-or-comfort-q.mp3
+- ar: بتجيب راحة وبتجيب قلق
+  en: (Money) brings comfort and brings worry
+  ar_chunks:
+  - - بتجيب
+    - 1
+  - - ' '
+    - 0
+  - - راحة
+    - 2
+  - - ' '
+    - 0
+  - - و
+    - 3
+  - - بتجيب
+    - 4
+  - - ' '
+    - 0
+  - - قلق
+    - 5
+  en_chunks:
+  - - '(Money) '
+    - 0
+  - - brings
+    - 1
+  - - ' '
+    - 0
+  - - comfort
+    - 2
+  - - ' '
+    - 0
+  - - and
+    - 3
+  - - ' '
+    - 0
+  - - brings
+    - 4
+  - - ' '
+    - 0
+  - - worry
+    - 5
+  audio: /audio/lessons/money-comfort-and-worry.mp3
+- ar: برأيك الحب اختيار ولا شعور؟
+  en: In your opinion, is love a choice or a feeling?
+  ar_chunks:
+  - - برأيك
+    - 1
+  - - ' '
+    - 0
+  - - الحب
+    - 2
+  - - ' '
+    - 0
+  - - اختيار
+    - 3
+  - - ' '
+    - 0
+  - - ولا
+    - 4
+  - - ' '
+    - 0
+  - - شعور
+    - 5
+  - - ؟
+    - 0
+  en_chunks:
+  - - In your opinion
+    - 1
+  - - ', is '
+    - 0
+  - - love
+    - 2
+  - - ' '
+    - 0
+  - - a choice
+    - 3
+  - - ' '
+    - 0
+  - - or
+    - 4
+  - - ' '
+    - 0
+  - - a feeling
+    - 5
+  - - '?'
+    - 0
+  audio: /audio/lessons/love-choice-or-feeling-q.mp3
+- ar: الحب اختيار، بس في شخص أسهل تحبه
+  en: Love is a choice, but some people are easier to love
+  ar_chunks:
+  - - الحب
+    - 1
+  - - ' '
+    - 0
+  - - اختيار
+    - 2
+  - - '، '
+    - 0
+  - - بس
+    - 3
+  - - ' '
+    - 0
+  - - في شخص
+    - 4
+  - - ' '
+    - 0
+  - - أسهل
+    - 5
+  - - ' '
+    - 0
+  - - تحبه
+    - 6
+  en_chunks:
+  - - Love
+    - 1
+  - - ' is '
+    - 0
+  - - a choice
+    - 2
+  - - ', '
+    - 0
+  - - but
+    - 3
+  - - ' '
+    - 0
+  - - some people
+    - 4
+  - - ' are '
+    - 0
+  - - easier
+    - 5
+  - - ' '
+    - 0
+  - - to love
+    - 6
+  audio: /audio/lessons/love-choice-some-easier.mp3
+- ar: أمان بدون مصاري ولا مصاري بدون أمان؟ شو بتختار؟
+  en: Security without money, or money without security? Which do you choose?
+  ar_chunks:
+  - - أمان
+    - 1
+  - - ' '
+    - 0
+  - - بدون مصاري
+    - 2
+  - - ' '
+    - 0
+  - - ولا
+    - 3
+  - - ' '
+    - 0
+  - - مصاري
+    - 4
+  - - ' '
+    - 0
+  - - بدون أمان
+    - 5
+  - - '؟ '
+    - 0
+  - - شو
+    - 6
+  - - ' '
+    - 0
+  - - بتختار
+    - 7
+  - - ؟
+    - 0
+  en_chunks:
+  - - Security
+    - 1
+  - - ' '
+    - 0
+  - - without money
+    - 2
+  - - ', '
+    - 0
+  - - or
+    - 3
+  - - ' '
+    - 0
+  - - money
+    - 4
+  - - ' '
+    - 0
+  - - without security
+    - 5
+  - - '? '
+    - 0
+  - - Which
+    - 6
+  - - ' '
+    - 0
+  - - do you choose
+    - 7
+  - - '?'
+    - 0
+  audio: /audio/lessons/security-or-money-q.mp3
+- ar: فالأمان أهم
+  en: So security is more important
+  ar_chunks:
+  - - ف
+    - 1
+  - - الأمان
+    - 2
+  - - ' '
+    - 0
+  - - أهم
+    - 3
+  en_chunks:
+  - - So
+    - 1
+  - - ' '
+    - 0
+  - - security
+    - 2
+  - - ' is '
+    - 0
+  - - more important
+    - 3
+  audio: /audio/lessons/so-security-more-important.mp3
+- ar: دافع عن المصاري كأنها أهم إشي
+  en: Defend money as if it's the most important thing
+  ar_chunks:
+  - - دافع عن
+    - 1
+  - - ' '
+    - 0
+  - - المصاري
+    - 2
+  - - ' '
+    - 0
+  - - كأنها
+    - 3
+  - - ' '
+    - 0
+  - - أهم إشي
+    - 4
+  en_chunks:
+  - - Defend
+    - 1
+  - - ' '
+    - 0
+  - - money
+    - 2
+  - - ' '
+    - 0
+  - - as if it's
+    - 3
+  - - ' '
+    - 0
+  - - the most important thing
+    - 4
+  audio: /audio/lessons/defend-money-as-if.mp3
+- ar: كيف ممكن تقنعني إنه المصاري أهم إشي؟
+  en: How could you convince me that money is the most important thing?
+  ar_chunks:
+  - - كيف
+    - 1
+  - - ' '
+    - 0
+  - - ممكن
+    - 2
+  - - ' '
+    - 0
+  - - تقنعني
+    - 3
+  - - ' '
+    - 0
+  - - إنه
+    - 4
+  - - ' '
+    - 0
+  - - المصاري
+    - 5
+  - - ' '
+    - 0
+  - - أهم إشي
+    - 6
+  - - ؟
+    - 0
+  en_chunks:
+  - - How
+    - 1
+  - - ' '
+    - 0
+  - - could
+    - 2
+  - - ' '
+    - 0
+  - - you convince me
+    - 3
+  - - ' '
+    - 0
+  - - that
+    - 4
+  - - ' '
+    - 0
+  - - money
+    - 5
+  - - ' is '
+    - 0
+  - - the most important thing
+    - 6
+  - - '?'
+    - 0
+  audio: /audio/lessons/convince-me-money.mp3
+- ar: إذا ما عندك مصاري، ما عندك طريقة تعطي إشي للعالم
+  en: If you don't have money, you have no way to give anything to the world
+  ar_chunks:
+  - - إذا
+    - 1
+  - - ' '
+    - 0
+  - - ما عندك
+    - 2
+  - - ' '
+    - 0
+  - - مصاري
+    - 3
+  - - '، '
+    - 0
+  - - ما عندك
+    - 4
+  - - ' '
+    - 0
+  - - طريقة
+    - 5
+  - - ' '
+    - 0
+  - - تعطي
+    - 6
+  - - ' '
+    - 0
+  - - إشي
+    - 7
+  - - ' '
+    - 0
+  - - للعالم
+    - 8
+  en_chunks:
+  - - If
+    - 1
+  - - ' '
+    - 0
+  - - you don't have
+    - 2
+  - - ' '
+    - 0
+  - - money
+    - 3
+  - - ', '
+    - 0
+  - - you have no
+    - 4
+  - - ' '
+    - 0
+  - - way
+    - 5
+  - - ' '
+    - 0
+  - - to give
+    - 6
+  - - ' '
+    - 0
+  - - anything
+    - 7
+  - - ' '
+    - 0
+  - - to the world
+    - 8
+  audio: /audio/lessons/no-money-no-way-to-give.mp3
+- ar: كم مرة غيّرت شغلك؟
+  en: How many times have you changed jobs?
+  ar_chunks:
+  - - كم مرة
+    - 1
+  - - ' '
+    - 0
+  - - غيّرت
+    - 2
+  - - ' '
+    - 0
+  - - شغلك
+    - 3
+  - - ؟
+    - 0
+  en_chunks:
+  - - How many times
+    - 1
+  - - ' '
+    - 0
+  - - have you changed
+    - 2
+  - - ' '
+    - 0
+  - - jobs
+    - 3
+  - - '?'
+    - 0
+  audio: /audio/lessons/how-many-times-changed-job.mp3
+- ar: 'شو أصعب: تغيير الشغل ولا الهجرة ولا بداية مشروع جديد ولا إنهاء علاقة؟'
+  en: 'What''s harder: changing jobs, migrating, starting a new business, or ending a relationship?'
+  ar_chunks:
+  - - شو أصعب
+    - 1
+  - - ': '
+    - 0
+  - - تغيير الشغل
+    - 2
+  - - ' ولا '
+    - 0
+  - - الهجرة
+    - 3
+  - - ' ولا '
+    - 0
+  - - بداية مشروع جديد
+    - 4
+  - - ' '
+    - 0
+  - - ولا
+    - 6
+  - - ' '
+    - 0
+  - - إنهاء علاقة
+    - 5
+  - - ؟
+    - 0
+  en_chunks:
+  - - What's harder
+    - 1
+  - - ': '
+    - 0
+  - - changing jobs
+    - 2
+  - - ', '
+    - 0
+  - - migrating
+    - 3
+  - - ', '
+    - 0
+  - - starting a new business
+    - 4
+  - - ', '
+    - 0
+  - - or
+    - 6
+  - - ' '
+    - 0
+  - - ending a relationship
+    - 5
+  - - '?'
+    - 0
+  audio: /audio/lessons/hardest-change-q.mp3
+- ar: إنت جربت الهجرة؟ جربتها؟
+  en: Have you experienced migration? Have you been through it?
+  ar_chunks:
+  - - إنت جربت
+    - 1
+  - - ' '
+    - 0
+  - - الهجرة
+    - 2
+  - - '؟ '
+    - 0
+  - - جربتها
+    - 3
+  - - ؟
+    - 0
+  en_chunks:
+  - - Have you experienced
+    - 1
+  - - ' '
+    - 0
+  - - migration
+    - 2
+  - - '? '
+    - 0
+  - - Have you been through it
+    - 3
+  - - '?'
+    - 0
+  audio: /audio/lessons/did-you-experience-migration.mp3
+- ar: وتغيير الشغل إنت متعوّد عليه؟
+  en: And changing jobs, are you used to it?
+  ar_chunks:
+  - - و
+    - 1
+  - - تغيير الشغل
+    - 2
+  - - ' '
+    - 0
+  - - إنت
+    - 3
+  - - ' '
+    - 0
+  - - متعوّد
+    - 4
+  - - ' '
+    - 0
+  - - عليه
+    - 5
+  - - ؟
+    - 0
+  en_chunks:
+  - - And
+    - 1
+  - - ' '
+    - 0
+  - - changing jobs
+    - 2
+  - - ', are '
+    - 0
+  - - you
+    - 3
+  - - ' '
+    - 0
+  - - used to
+    - 4
+  - - ' '
+    - 0
+  - - it
+    - 5
+  - - '?'
+    - 0
+  audio: /audio/lessons/used-to-changing-jobs-q.mp3
+- ar: عمرك بلّشت مشروع جديد لحالك؟
+  en: Have you ever started a new business on your own?
+  ar_chunks:
+  - - عمرك
+    - 1
+  - - ' '
+    - 0
+  - - بلّشت
+    - 2
+  - - ' '
+    - 0
+  - - مشروع
+    - 3
+  - - ' '
+    - 0
+  - - جديد
+    - 4
+  - - ' '
+    - 0
+  - - لحالك
+    - 5
+  - - ؟
+    - 0
+  en_chunks:
+  - - 'Have '
+    - 0
+  - - you
+    - 2
+  - - ' '
+    - 0
+  - - ever
+    - 1
+  - - ' '
+    - 0
+  - - started
+    - 2
+  - - ' a '
+    - 0
+  - - new
+    - 4
+  - - ' '
+    - 0
+  - - business
+    - 3
+  - - ' '
+    - 0
+  - - on your own
+    - 5
+  - - '?'
+    - 0
+  audio: /audio/lessons/ever-started-business-alone.mp3
+- ar: لو رجع فيك الزمن، أي واحد من هدول بتعمله أبكر؟
+  en: If you could go back in time, which of these would you do earlier?
+  ar_chunks:
+  - - لو
+    - 1
+  - - ' '
+    - 0
+  - - رجع فيك الزمن
+    - 2
+  - - '، '
+    - 0
+  - - أي واحد
+    - 3
+  - - ' '
+    - 0
+  - - من هدول
+    - 4
+  - - ' '
+    - 0
+  - - بتعمله
+    - 5
+  - - ' '
+    - 0
+  - - أبكر
+    - 6
+  - - ؟
+    - 0
+  en_chunks:
+  - - If
+    - 1
+  - - ' '
+    - 0
+  - - you could go back in time
+    - 2
+  - - ', '
+    - 0
+  - - which
+    - 3
+  - - ' '
+    - 0
+  - - of these
+    - 4
+  - - ' '
+    - 0
+  - - would you do
+    - 5
+  - - ' '
+    - 0
+  - - earlier
+    - 6
+  - - '?'
+    - 0
+  audio: /audio/lessons/which-one-earlier-q.mp3
+- ar: كان في كلب بالشارع، عشان هيك عصّب
+  en: There was a dog in the street, that's why he got angry
+  ar_chunks:
+  - - كان في
+    - 1
+  - - ' '
+    - 0
+  - - كلب
+    - 2
+  - - ' '
+    - 0
+  - - بالشارع
+    - 3
+  - - '، '
+    - 0
+  - - عشان هيك
+    - 4
+  - - ' '
+    - 0
+  - - عصّب
+    - 5
+  en_chunks:
+  - - There was
+    - 1
+  - - ' a '
+    - 0
+  - - dog
+    - 2
+  - - ' '
+    - 0
+  - - in the street
+    - 3
+  - - ', '
+    - 0
+  - - that's why
+    - 4
+  - - ' '
+    - 0
+  - - he got angry
+    - 5
+  audio: /audio/lessons/dog-in-street-got-angry.mp3
+---
+
+Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.

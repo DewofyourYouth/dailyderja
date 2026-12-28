@@ -2,8 +2,12 @@
 {{- $i := .item -}}
 <details class="corr" id="{{ cond .onIndex "c-" "post-" }}{{ $i.id }}"{{ if .open }} open{{ end }}>
   <summary><span class="corr__en">{{ $i.en }}</span><span class="corr__n" title="Number {{ $i.n }}">{{ $i.n }}</span></summary>
-  {{ partial "correction-answer.html" (dict "item" $i "page" .page "verb" (cond .onIndex "said" "wrote") "meant" true) }}
-  <p class="corr__meta">{{ (time.AsTime $i.date).Format "2 January 2006" }}
-    {{- if $i.native }}, recorded by a native speaker{{ end }}
-    {{- if .onIndex }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }}, from <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end }}</p>
+  {{ partial "correction-answer.html" (dict "item" $i "page" .page "verb" (cond .onIndex "said" "wrote") "meant" true "type" (not .onIndex)) }}
+  {{- /* The lesson page is found by its date, so a new lesson page links itself. */ -}}
+  {{- $day := (time.AsTime $i.date).Format "2006-01-02" }}
+  {{- $lesson := false }}
+  {{- with site.GetPage "/lessons" }}{{ range .RegularPages }}{{ if and (eq .Params.variety "shami") (eq (.Date.Format "2006-01-02") $day) }}{{ $lesson = . }}{{ end }}{{ end }}{{ end }}
+  <p class="corr__meta">Corrected on {{ (time.AsTime $i.date).Format "2 January 2006" }}{{ if $i.native }}, recorded by a native speaker{{ end }}.
+    {{ with $lesson }}Lesson: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}
+    {{ if .onIndex }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }}Blog post: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}{{ end }}{{ end }}</p>
 </details>

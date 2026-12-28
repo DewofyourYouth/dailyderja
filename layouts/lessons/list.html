@@ -13,7 +13,7 @@
       {{ range .ByDate.Reverse }}
       <li>
         {{ with .Resources.GetMatch "featured.*" }}{{ $t := .Resize "360x q80" }}<img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
-        <span><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a><br>{{ len .Params.sentences }} sentences</span>
+        <span><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a><br>{{ len .Params.sentences }} {{ if .Params.wordsToo }}words and phrases{{ else }}sentences{{ end }}</span>
       </li>
       {{ end }}
     </ul>
