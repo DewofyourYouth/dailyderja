@@ -38,7 +38,7 @@
   </div>
 
   {{ with $url }}
-  <a class="tutor-card__cta" href="{{ . }}" target="_blank" rel="noopener noreferrer sponsored">
+  <a class="tutor-card__cta" href="{{ . }}" data-tutor="{{ $name }}" target="_blank" rel="noopener noreferrer sponsored">
     <span>Book with {{ $name }}</span>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>

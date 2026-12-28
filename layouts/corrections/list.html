@@ -49,7 +49,7 @@
     {{ end }}
     {{ range $key, $t := site.Data.tutors }}
     {{ $n := 0 }}{{ range $rules }}{{ $n = add $n (len (where .items "tutor" $key)) }}{{ end }}
-    {{ if $n }}{{ with $t }}<p class="corr-posts"><a href="{{ .url }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on italki (referral link), caught {{ $n }} of these.</p>{{ end }}{{ end }}
+    {{ if $n }}{{ with $t }}<p class="corr-posts"><a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on {{ .platform }} (referral link), caught {{ $n }} of these.</p>{{ end }}{{ end }}
     {{ end }}
     <div class="corr-tools">
       <button type="button" class="corr-all" id="corr-all" aria-pressed="false" hidden>Test yourself: hide the answers</button>

@@ -1185,6 +1185,7 @@ sentences:
   - - .
     - 0
   audio: /audio/lessons/tn-always-forget-socks.mp3
+tutor: arij
 ---
 
 Sentences from my own Tunisian Arabic lessons, with the Shami version for comparison. I'm a learner, and the ones marked “being checked” haven't been confirmed by a Tunisian speaker yet. Matching colours show which Arabic goes with which English.
