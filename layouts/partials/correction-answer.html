@@ -1,5 +1,6 @@
 {{/* The correction itself, the way a scribe did it: my word struck out in red, the right one
-     beside it, signed صح. dict: item, page, verb ("said"/"wrote"), meant (add what it meant). */}}
+     beside it, signed صح. dict: item, page, verb ("said"/"wrote"), meant (add what it meant),
+     type (name the kind of mistake, where no heading does). */}}
 {{- $i := .item -}}
 {{- $words := split $i.ar " " -}}{{/* the mark stays on the line of the last word */}}
 <div class="corr-a">
@@ -9,5 +10,5 @@
   </div>
   <p class="corr-a__wrong" dir="ltr" lang="en">I {{ .verb }} <del dir="rtl" lang="ar">{{ $i.wrong }}</del>
     {{- if .meant }}{{ with $i.oops }}, which means “{{ strings.TrimSuffix "." . }}.”{{ end }}{{ end }}{{ if not (and .meant $i.oops) }}{{ if not (strings.HasSuffix $i.wrong ".") }}.{{ end }}{{ end }}</p>
-  {{ with $i.why }}<p class="corr-a__why" dir="ltr" lang="en">{{ . }}</p>{{ end }}
+  {{ with $i.why }}<p class="corr-a__why" dir="ltr" lang="en">{{ if $.type }}<b>{{ $i.type }}.</b> {{ end }}{{ . }}</p>{{ end }}
 </div>
