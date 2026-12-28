@@ -2,7 +2,6 @@
 - id: agreement
   title: Making things match
   tip: Adjectives, verbs and “this” copy the gender and number of the noun. Plural things count as feminine singular.
-  emoji: 👯
   lessons: 8
   items:
   - id: ai-forget-how-to-think
@@ -107,7 +106,6 @@
 - id: small-words
   title: The small word after the verb
   tip: Learn the verb together with its small word. It often isn't the one English uses.
-  emoji: 🧩
   lessons: 8
   items:
   - id: thought-about-new-job
@@ -197,7 +195,6 @@
 - id: numbers
   title: Numbers
   tip: Two is one word ending in ـين. 3 to 10 take a plural. From 11 up it's singular again.
-  emoji: 🔢
   lessons: 5
   items:
   - id: two-reasons
@@ -251,7 +248,6 @@
 - id: no-b
   title: No b- after lazim, rah, biddi, mumkin
   tip: After these words, or after another verb, the next verb drops its بـ.
-  emoji: ✂️
   lessons: 4
   items:
   - id: correction-hard-learn-read
@@ -306,7 +302,6 @@
 - id: habit-b
   title: Habits do need b-
   tip: For what you usually do, the verb takes بـ.
-  emoji: 🔁
   lessons: 3
   items:
   - id: correction-iza-btitdarrab-btinjah
@@ -354,7 +349,6 @@
 - id: past
   title: Past verbs
   tip: 'The past changes the end of the verb. Nothing goes in front: no بـ, no يـ.'
-  emoji: ⏪
   lessons: 3
   items:
   - id: wadda-past-ihna
@@ -393,7 +387,6 @@
 - id: joining
   title: Joining sentences
   tip: Arabic likes a joining word, but only one.
-  emoji: 🔗
   lessons: 3
   items:
   - id: because-they
@@ -435,16 +428,6 @@
     n: 88
     native: false
     audio: /audio/corrections/correction-w-byifhamu.mp3
-  - id: correction-halla-rah-ajawib
-    date: '2026-12-21'
-    en: Usually I don't answer them, but now I will
-    ar: بالعادة ما بجاوبهم، بس هلّأ رح أجاوب
-    wrong: بس هلّأ رح أجاوبكم
-    why: Understandable, but it jumps from “them” to “you”. Leaving the ending off avoids that.
-    post: learning-arabic-unteach-fear
-    n: 89
-    native: false
-    audio: /audio/corrections/correction-halla-rah-ajawib.mp3
   - id: correction-baad-ma-asha-weights
     date: '2026-12-20'
     en: Every day after I wake up, I lift weights.
@@ -457,7 +440,6 @@
 - id: soon
   title: “Soon” is not the same as “near”
   tip: قريب is near, for places. Soon is قريباً or عن قريب.
-  emoji: ⏳
   lessons: 2
   items:
   - id: things-improve-soon
@@ -481,7 +463,6 @@
 - id: negation
   title: Saying no
   tip: ما goes with verbs. مش goes with everything else.
-  emoji: 🙅
   lessons: 2
   items:
   - id: ma-not-la-verb
@@ -503,7 +484,6 @@
 - id: right-word
   title: The right word
   tip: Usually a word carried over from English, Hebrew, Tunisian or formal Arabic.
-  emoji: 🎯
   lessons: 16
   items:
   - id: linguist
@@ -564,7 +544,7 @@
     ar: رح نرتّب
     wrong: رح ننظّف
     why: نظّف is to clean. Putting things away is رتّب.
-    oops: We'll scrub (the toys)
+    oops: We'll scrub the toys
     n: 79
     native: false
     audio: /audio/corrections/nadhdhaf-vs-rattab.mp3
@@ -669,7 +649,7 @@
     audio: /audio/corrections/shofan-vs-shair.mp3
   - id: takhassus-major
     date: '2026-11-08'
-    en: a major (at university)
+    en: a university major
     ar: تخصص
     wrong: خصوصي
     oops: private
@@ -748,10 +728,10 @@
     audio: /audio/corrections/daw-light.mp3
   - id: talabt-not-amart
     date: '2026-10-01'
-    en: I ordered (food)
+    en: I ordered dinner
     ar: طلبت
     wrong: أمرت
-    oops: I commanded (dinner)
+    oops: I commanded dinner
     star: true
     n: 2
     native: false
@@ -759,7 +739,6 @@
 - id: sound-alikes
   title: Words that sound alike
   tip: One letter or one long vowel makes it a different word.
-  emoji: 👂
   lessons: 9
   items:
   - id: correction-kizb-aktar-ishi-biyzi3jni
@@ -810,7 +789,7 @@
     audio: /audio/corrections/correction-samiyye-vs-shamiyye.mp3
   - id: correction-min-khilal
     date: '2026-11-16'
-    en: through, by means of
+    en: through
     ar: من خلال
     wrong: من هلال
     post: aramaic-video
@@ -863,7 +842,7 @@
     audio: /audio/corrections/correction-bakrah-vs-bukra.mp3
   - id: correction-aman-vs-amin
     date: '2026-11-15'
-    en: security, safety
+    en: security
     ar: الأمان
     wrong: الأمين
     oops: the trustworthy guy
