@@ -66,6 +66,7 @@
                The {{< subscribe >}} shortcode only records that the post wants a card
                (and any overrides); it renders here, once. */}}
           {{ partial "audio-source-note.html" . }}
+          {{ partial "post-corrections.html" . }}
           {{ partial "read-in-context.html" . }}
           {{ with .Store.Get "ddSubscribe" }}
             {{ if not ($.Store.Get "ddSubscribeInline") }}{{ partial "subscribe-card.html" . }}{{ end }}
