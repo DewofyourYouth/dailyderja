@@ -9,7 +9,7 @@
   {{ end }}
   <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
   <div class="prose dark:prose-invert">{{ .Content }}</div>
-  {{ with .Params.tutor }}{{ with index site.Data.tutors . }}<p class="lesson-phrases__credit">My teacher for this lesson was <a href="{{ .url }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on italki (referral link).</p>{{ end }}{{ end }}
+  {{ with .Params.tutor }}{{ with index site.Data.tutors . }}<p class="lesson-phrases__credit">My teacher for this lesson was <a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on {{ .platform }} (referral link).</p>{{ end }}{{ end }}
   {{ partial "audio-source-note.html" . }}
   <section class="example-block{{ if eq .Params.variety "tunisian" }} example-block--tunisian{{ end }}">
     <div class="example-list" dir="rtl">

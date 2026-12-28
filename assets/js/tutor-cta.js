@@ -1,5 +1,5 @@
 // Append a "Tutor Recommendations" CTA after likely vocabulary tables,
-// and track clicks to the tutor page + platform links on the tutor page.
+// and track clicks to the tutor page + tutoring-platform links on every page.
 (function () {
   function trackEvent(name, params) {
     if (typeof window.gtag !== "function") return;
@@ -103,35 +103,25 @@
     return "";
   }
 
+  // Any link to a tutoring platform, on any page. "click" covers left clicks and
+  // the keyboard; "auxclick" covers opening in a new tab with the middle button.
   function trackTutorPlatformClicks() {
-    const onTutorPage =
-      window.location.pathname === "/tutors/" ||
-      window.location.pathname.startsWith("/tutors/");
-    if (!onTutorPage) return;
-
-    const links = Array.from(
-      document.querySelectorAll(".article-content a[href]"),
-    );
-    links.forEach((link) => {
-      const href = link.getAttribute("href") || "";
-      if (!href.startsWith("http://") && !href.startsWith("https://")) return;
-
-      let platform = "";
-      try {
-        platform = platformFromHost(new URL(href).host);
-      } catch (e) {
-        platform = "";
-      }
+    function onClick(event) {
+      if (event.type === "auxclick" && event.button !== 1) return;
+      const link = event.target.closest && event.target.closest("a[href]");
+      if (!link) return;
+      const platform = platformFromHost(link.hostname);
       if (!platform) return;
-
-      link.addEventListener("click", () => {
-        trackEvent("tutor_platform_click", {
-          platform,
-          link_text: (link.textContent || "").trim().slice(0, 80),
-          link_url: href,
-        });
+      const text = (link.textContent || "").trim().slice(0, 80);
+      trackEvent("tutor_platform_click", {
+        platform,
+        tutor: link.dataset.tutor || "",
+        link_text: text,
+        link_url: link.href.slice(0, 100), // GA4 keeps 100 characters
       });
-    });
+    }
+    document.addEventListener("click", onClick);
+    document.addEventListener("auxclick", onClick);
   }
 
   function init() {

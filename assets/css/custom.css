@@ -1396,6 +1396,7 @@ section.article-ltr {
 }
 .dark .learn__h { color: var(--color-accent-light, #ebd3aa); }
 .learn__h span { flex: none; }
+.dark .learn__lead { color: #cbb68d; }
 .learn__h::after {
   content: "";
   flex: 1 1 auto;
@@ -5060,3 +5061,23 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 @media (prefers-reduced-motion: reduce) {
   .corr-a__wrong del, .corr-a__sahh { animation: none; }
 }
+
+/* Learn page: a few mistakes and lessons, set as columns between rules */
+.learn-pair { display: grid; gap: 0 2.4rem; }
+@media (min-width: 768px) {
+  .learn-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .learn-pair--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.learn-pair__item { border-top: 1px solid var(--corr-line); padding: 1.1rem 0 1.4rem; }
+.learn-oops__meant, .learn-oops__said { font-family: var(--font-display); line-height: 1.25; text-wrap: balance; }
+.learn-oops__meant { color: var(--corr-soft); font-size: 1.1rem; }
+.learn-oops__said { font-weight: 700; font-size: 1.5rem; }
+.learn-pair .corr-a { margin-top: 0.7rem; }
+.learn-lesson__title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.35; }
+.learn-lesson__title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.learn-lesson__line { display: flex; align-items: center; justify-content: flex-end; gap: 0.9rem; margin-top: 0.55rem; }
+.learn-lesson__line p { font-family: "Zain", system-ui, sans-serif; font-weight: 700; font-size: 1.4rem; line-height: 1.5; color: var(--corr-gold); }
+.learn-lesson__en { color: var(--corr-soft); }
+.learn__more { margin: 0.4rem 0 0; font-size: 1.05rem; font-weight: 600; color: var(--color-accent-dark, #9f6429); }
+.learn__more a { text-decoration: underline; text-underline-offset: 4px; }
+.dark .learn__more { color: var(--color-accent-light, #ebd3aa); }

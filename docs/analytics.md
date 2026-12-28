@@ -17,7 +17,7 @@ form contents, or other personal data are sent — only paths, file names, and f
 | `channel_click` | WhatsApp / Telegram / Discord link in a signup card clicked. | `channel`, `channel_location` | `layouts/partials/extend-footer.html` |
 | `audio_play` | A pronunciation clip starts playing (each press of play, including after a pause). | `audio_file`, `page_path` | `layouts/partials/audio-pron.html`, `/start/` taste card |
 | `tutor_page_click` | Any link to `/tutors/` clicked (nav, vocab-table CTA, learn page). | `cta_source`, `link_text`, `link_url` | `assets/js/tutor-cta.js` |
-| `tutor_platform_click` | Outbound tutor-platform link on `/tutors/` clicked. | `platform`, `link_text`, `link_url` | `assets/js/tutor-cta.js` |
+| `tutor_platform_click` | Link to a tutoring platform (italki, Preply…) clicked, on **any** page (only `/tutors/` before 2026-12-28). Use the page path for where, `link_text` for which tutor. | `platform`, `tutor` (from `data-tutor`), `link_text`, `link_url` | `assets/js/tutor-cta.js` |
 | `community_click` | `.jc-btn` community button clicked (only if a page renders one). | `platform`, `link_url`, `page_path` | `assets/js/community-cta.js` |
 | `recommendation_click` | **New.** A same-site link inside an onward-reading block is clicked. One per click. | `rec_type` (`context`, `related`, `path`), `rec_location` (`article`, `home`, `start`, `learn`), `source_path`, `destination_path` | `assets/js/rec-tracking.js` |
 | `story_share` | **New.** The "Share to Instagram story" button under a post is used. One per completed share sheet, or per download click. | `share_method` (`share` = the phone's share sheet completed, not necessarily posted to Instagram; `download` = the card was downloaded instead), `page_path` | `assets/js/story-share.js` |
@@ -68,6 +68,7 @@ All of the table below are registered (2026-10-11; data starts from that date). 
 | Audio file | `audio_file` | `audio_play` |
 | CTA source | `cta_source` | `tutor_page_click` |
 | Tutor platform | `platform` | `tutor_platform_click`, `community_click` |
+| Tutor (**not registered yet**) | `tutor` | `tutor_platform_click` |
 
 `page_path` (sent by `audio_play` and `community_click`) duplicates GA's built-in page
 path dimension. Only register it if you need it in an event-scoped report.
