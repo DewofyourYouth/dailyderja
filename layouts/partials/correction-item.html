@@ -1,18 +1,9 @@
-{{/* One correction. dict: item, page, open (answer visible), showPost (index page: link to the post), id (optional prefix). */}}
+{{/* One line in the list. dict: item, page, open, onIndex (false under a blog post). */}}
 {{- $i := .item -}}
-<details class="corr" id="{{ .id | default (cond .showPost "c-" "post-") }}{{ $i.id }}"{{ if .open }} open{{ end }}>
-  <summary><span class="corr__en" dir="ltr" lang="en">{{ $i.en }}</span><span class="corr__n">#{{ $i.n }}</span></summary>
-  <div class="corr__body">
-    <div class="corr__right">
-      <p dir="rtl" lang="ar">{{ $i.ar }}</p>
-      {{ with $i.audio }}{{ partial "audio-pron.html" (dict "src" . "page" $.page "label" $i.ar) }}{{ end }}
-    </div>
-    <div class="corr__oops" dir="ltr" lang="en">
-      <span class="corr__badge">Oops!</span> I {{ cond .showPost "said" "wrote" }} <bdi dir="rtl" lang="ar">{{ $i.wrong }}</bdi>
-      {{- with $i.oops }}<span class="corr__meant">which means <strong>“{{ . }}”</strong> 😅</span>{{ end }}
-    </div>
-    {{ with $i.why }}<p class="corr__why" dir="ltr" lang="en">💡 {{ . }}</p>{{ end }}
-    <p class="corr__meta" dir="ltr" lang="en">{{ if $i.native }}🎙️ Native speaker recording · {{ end }}{{ (time.AsTime $i.date).Format "2 January 2006" }}
-      {{- if .showPost }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }} · from <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end }}</p>
-  </div>
+<details class="corr" id="{{ cond .onIndex "c-" "post-" }}{{ $i.id }}"{{ if .open }} open{{ end }}>
+  <summary><span class="corr__en">{{ $i.en }}</span><span class="corr__n" title="Number {{ $i.n }}">{{ $i.n }}</span></summary>
+  {{ partial "correction-answer.html" (dict "item" $i "page" .page "verb" (cond .onIndex "said" "wrote") "meant" true) }}
+  <p class="corr__meta">{{ (time.AsTime $i.date).Format "2 January 2006" }}
+    {{- if $i.native }}, recorded by a native speaker{{ end }}
+    {{- if .onIndex }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }}, from <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end }}</p>
 </details>

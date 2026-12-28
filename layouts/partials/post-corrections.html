@@ -5,9 +5,9 @@
   {{ range site.Data.corrections }}{{ range .items }}{{ if eq .post $slug }}{{ $hits = $hits | append . }}{{ end }}{{ end }}{{ end }}
 {{ end }}
 {{ with $hits }}
-<section class="post-corrections not-prose" dir="ltr" lang="en">
-  <h2>Oops! What I learned from this post 😅</h2>
-  {{ range . }}{{ partial "correction-item.html" (dict "item" . "page" $ "open" true "showPost" false) }}{{ end }}
-  <p class="corr__meta"><a href="{{ "corrections/" | relLangURL }}">More of my mistakes →</a></p>
+<section class="corrections post-corrections not-prose" dir="ltr" lang="en">
+  <h2>Oops! What I got wrong here</h2>
+  {{ range . }}{{ partial "correction-item.html" (dict "item" . "page" $ "open" true "onIndex" false) }}{{ end }}
+  <p class="corr__meta"><a href="{{ "corrections/" | relLangURL }}">See all my mistakes</a></p>
 </section>
 {{ end }}
