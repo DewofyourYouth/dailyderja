@@ -113,9 +113,41 @@
     audio: /audio/corrections/floor-before-last.mp3
 - id: gender
   title: Gender agreement
-  tip: Adjectives, verbs and “this” have to match the gender of the noun. Plural things count as feminine singular.
+  tip: Adjectives, verbs and “this” have to match the gender of the noun. Plural things usually count as feminine singular.
   lessons: 6
   items:
+  - id: non-human-plural-them
+    date: '2026-12-29'
+    en: I repeat them (my mistakes)
+    ar: بكرّرها
+    wrong: بكرّرهم
+    type: Gender agreement
+    why: أغلاط (mistakes) are things, not people, so in Shami “them” is usually ـها, the same ending as “her”. Yes, I get the grammar of the word “mistakes” wrong.
+    n: 102
+    verb: always want to say
+    compare:
+    - en: I repeat them
+      shami: بكرّرها
+      shami_ipa: bakarˈrerha
+      tunisian: نكرّرهم
+      tunisian_ipa: nkarˈrarhum
+    - en: I correct them
+      shami: بصحّحها
+      shami_ipa: basˤaħˈħeħha
+      tunisian: نصحّحهم
+      tunisian_ipa: nsˤaħˈħaħhum
+    - en: I’m used to them
+      shami: متعوّد عليها
+      shami_ipa: metˈʕawwed ʕaˈleːha
+      tunisian: متعوّد عليهم
+      tunisian_ipa: mitˈʕawwid ˈʕliːhum
+    note: 'I got used to this one from Tunisian, which generally uses the plural ـهم for things too. (The نـ in the Tunisian verbs means “I”, not “we”.) I’ve done it many times in Shami, and I keep forgetting the rule, even though a tutor taught it to me in November ([number 21](#c-kalimat-saabe)). I think I’ve been corrected once or twice. Usually nobody says anything, because they know what I mean, which is very kind and no help at all.
+
+
+      ـهم isn’t always wrong in Shami, either. Levantine speakers also use the plural for things in some contexts, and I’ve heard a tutor do it about sentences. But ـها is the common pattern, and the one I’m trying to make a habit.'
+    about: corrections-section-launch
+    native: false
+    audio: /audio/corrections/non-human-plural-them.mp3
   - id: ai-forget-how-to-think
     date: '2026-12-28'
     en: We might forget how to think without it. (AI)

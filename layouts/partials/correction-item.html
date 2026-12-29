@@ -3,11 +3,27 @@
 <details class="corr" id="{{ cond .onIndex "c-" "post-" }}{{ $i.id }}"{{ if .open }} open{{ end }}>
   <summary><span class="corr__en">{{ $i.en }}</span><span class="corr__n" title="Number {{ $i.n }}">{{ $i.n }}</span></summary>
   {{ partial "correction-answer.html" (dict "item" $i "page" .page "verb" (cond .onIndex "said" "wrote") "meant" true "type" (not .onIndex)) }}
+  {{- with $i.compare }}
+  <table class="corr-cmp">
+    <thead><tr><th scope="col">English</th><th scope="col">Shami</th><th scope="col">Tunisian</th></tr></thead>
+    <tbody>
+      {{- range . }}
+      <tr><th scope="row">{{ .en }}</th>
+        <td><span dir="rtl" lang="ar">{{ .shami }}</span><span class="corr-cmp__ipa">/{{ .shami_ipa }}/</span></td>
+        <td><span dir="rtl" lang="ar">{{ .tunisian }}</span><span class="corr-cmp__ipa">/{{ .tunisian_ipa }}/</span></td></tr>
+      {{- end }}
+    </tbody>
+  </table>
+  {{- end }}
+  {{- with $i.note }}
+  <div class="corr-note">{{ . | $.page.RenderString (dict "display" "block") }}</div>
+  {{- end }}
   {{- /* The lesson page is found by its date, so a new lesson page links itself. */ -}}
   {{- $day := (time.AsTime $i.date).Format "2006-01-02" }}
   {{- $lesson := false }}
   {{- with site.GetPage "/lessons" }}{{ range .RegularPages }}{{ if and (eq .Params.variety "shami") (eq (.Date.Format "2006-01-02") $day) }}{{ $lesson = . }}{{ end }}{{ end }}{{ end }}
-  <p class="corr__meta">Corrected{{ with $i.tutor }}{{ with index site.Data.tutors . }} by <a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>{{ end }}{{ end }} on {{ (time.AsTime $i.date).Format "2 January 2006" }}{{ if $i.native }}, recorded by a native speaker{{ end }}.
+  <p class="corr__meta">{{ cond (isset $i "about") "Added" "Corrected" }}{{ with $i.tutor }}{{ with index site.Data.tutors . }} by <a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>{{ end }}{{ end }} on {{ (time.AsTime $i.date).Format "2 January 2006" }}{{ if $i.native }}, recorded by a native speaker{{ end }}.
     {{ with $lesson }}Lesson: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}
+    {{ with $i.about }}{{ with site.GetPage (printf "/blog/%s" .) }}It started with this blog post: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}{{ end }}
     {{ if .onIndex }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }}Blog post: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}{{ end }}{{ end }}</p>
 </details>
