@@ -1666,6 +1666,7 @@ sentences:
   - - .
     - 0
   audio: /audio/lessons/lazim-tkun-mawjud-shakhsiyyan.mp3
+tutor: ola
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.

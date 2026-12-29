@@ -9,5 +9,6 @@
   <h2>Oops! What I got wrong here</h2>
   {{ range . }}{{ partial "correction-item.html" (dict "item" . "page" $ "open" true "onIndex" false) }}{{ end }}
   <p class="corr__meta"><a href="{{ "corrections/" | relLangURL }}">See all my mistakes</a></p>
+  <p class="corr__meta">Links on tutors’ names are referral links.</p>
 </section>
 {{ end }}

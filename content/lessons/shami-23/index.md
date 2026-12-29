@@ -98,6 +98,7 @@ sentences:
   - - a loved one
     - 5
   audio: /audio/lessons/biggest-fear-loved-one.mp3
+tutor: ola
 wordsToo: true
 ---
 
