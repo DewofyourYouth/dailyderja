@@ -1056,6 +1056,7 @@ sentences:
   - - clean
     - 4
   audio: /audio/lessons/easy-clean-thing.mp3
+tutor: ola
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.

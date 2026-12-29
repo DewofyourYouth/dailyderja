@@ -1075,6 +1075,7 @@ sentences:
   - - he got angry
     - 5
   audio: /audio/lessons/dog-in-street-got-angry.mp3
+tutor: ola
 ---
 
 Sentences from my own Shami (Levantine) Arabic lessons. I'm a learner sharing what I study, so use whatever helps. Matching colours show which Arabic goes with which English.

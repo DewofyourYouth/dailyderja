@@ -21,6 +21,7 @@
     ar: عالوقت
     wrong: في الوقت
     type: Prepositions
+    tutor: ola
     why: “On time” is عالوقت, short for على الوقت. It doesn’t take في.
     n: 83
     native: false
@@ -42,6 +43,7 @@
     ar: قبل الطيارة
     wrong: قبل من
     type: Prepositions
+    tutor: ola
     why: 'The same mistake again: no من after قبل.'
     n: 63
     native: false
@@ -131,6 +133,7 @@
     ar: هاي نصيحتي إله.
     wrong: هاد نصيحتي
     type: Gender agreement
+    tutor: ola
     why: نصيحة is feminine, so “this” is هاي, not هاد.
     n: 82
     native: false
@@ -172,6 +175,7 @@
     ar: الكلمات صعبة
     wrong: الكلمات صعب
     type: Gender agreement
+    tutor: ola
     why: Plural things count as feminine singular, so صعب becomes صعبة.
     n: 21
     native: false
@@ -182,6 +186,7 @@
     ar: في رأيي
     wrong: في رأيتي
     type: Gender agreement
+    tutor: ola
     why: The ت in ـتي only comes with words that end in ة. رأي doesn’t, so it’s رأيي.
     n: 22
     native: false
@@ -192,6 +197,7 @@
     ar: هي بتقول لي
     wrong: هي بقول لي
     type: Gender agreement
+    tutor: ola
     why: “She” verbs start with بتـ. Without the ت it isn’t “she”.
     n: 11
     native: false
@@ -218,6 +224,7 @@
     ar: السفر الرابع
     wrong: السفر الأربعة
     type: Numbers
+    tutor: ola
     why: أربعة is “four”. “Fourth” is رابع.
     n: 91
     native: false
@@ -228,6 +235,7 @@
     ar: 3 ساعات
     wrong: 3 ساعة
     type: Numbers
+    tutor: ola
     why: 'After 3 to 10 the noun is plural: ساعات, not ساعة.'
     n: 62
     native: false
@@ -238,6 +246,7 @@
     ar: مقابلتين
     wrong: 2 مقابلات
     type: Numbers
+    tutor: ola
     why: 'Two of something is one word: add ـين to the noun, with no separate “2”.'
     n: 42
     native: false
@@ -286,6 +295,7 @@
     ar: أصحاب جداد
     wrong: أصحاب جديد
     type: Plural agreement
+    tutor: ola
     why: أصحاب is plural, so جديد becomes جداد.
     n: 10
     native: false
@@ -296,6 +306,7 @@
     ar: لما الولاد يشوفوني
     wrong: لما الولاد يشوفني
     type: Plural agreement
+    tutor: ola
     why: الولاد is plural, so the verb ends in ـوا, and that و stays before ـني. يشوفني is “he sees me”.
     n: 3
     native: false
@@ -321,6 +332,7 @@
     ar: صعب يتعلم يقرأ.
     wrong: يتعلم بقرأ
     type: No b- after another verb
+    tutor: ola
     why: 'When one verb follows another, the second drops its بـ. It also has to be “he”: يقرأ.'
     n: 90
     native: false
@@ -331,6 +343,7 @@
     ar: لازم أنصحه.
     wrong: لازم بنصحه
     type: No b- after another verb
+    tutor: ola
     why: 'After لازم, the verb drops its بـ: أنصحه, not بنصحه.'
     n: 80
     native: false
@@ -390,6 +403,7 @@
     ar: إذا بتدرّب أكتر، بتنجح.
     wrong: إذا تدرّب، بتنجح
     type: Habits need b-
+    tutor: ola
     why: 'After إذا, the present verb keeps its بـ: إذا بتدرّب.'
     n: 81
     native: false
@@ -400,6 +414,7 @@
     ar: ما بشتغل يوم الجمعة
     wrong: ما بدي بشتغل في الجمعة
     type: Habits need b-
+    tutor: ola
     why: A habit is ما بشتغل. ما بدي means “I don’t want to”. Days take يوم, not في.
     n: 59
     native: false
@@ -410,6 +425,7 @@
     ar: بعدين بروح
     wrong: بعدين أنا رايح
     type: Habits need b-
+    tutor: ola
     why: 'A habit takes the verb: بروح. رايح is “I’m going” right now.'
     n: 60
     native: false
@@ -420,6 +436,7 @@
     ar: بتجربتي، إنتِ ما بتتأخري.
     wrong: تجربتي أنت ما تتأخر شوي
     type: Habits need b-
+    tutor: ola
     why: It’s a habit, so the verb takes بـ, and it ends in ـي because I’m talking to a woman. “In” is the بـ in بتجربتي.
     n: 61
     native: false
@@ -430,6 +447,7 @@
     ar: الهدف بتغيّر
     wrong: يتغير
     type: Habits need b-
+    tutor: ola
     why: 'This is true in general, so the verb takes بـ: بتغيّر.'
     n: 41
     native: false
@@ -528,6 +546,7 @@
     ar: كل يوم بعد ما أصحى، برفع أثقال.
     wrong: كل يوم بعد أصحى
     type: Connecting words
+    tutor: ola
     why: “After” is بعد ما when a verb follows. بعد alone goes before a noun.
     n: 84
     native: false
@@ -609,6 +628,7 @@
     ar: هاد حماه
     wrong: حماته
     type: Wrong word
+    tutor: ola
     why: حما is a father-in-law. حماة, with ة, is a mother-in-law.
     oops: his mother-in-law
     n: 92
@@ -620,6 +640,7 @@
     ar: وجبة كبيرة
     wrong: فترة
     type: Wrong word
+    tutor: ola
     why: وجبة is a meal. فترة is a period of time.
     oops: a period of time
     n: 94
@@ -631,6 +652,7 @@
     ar: برفع أثقال
     wrong: أعمل وزن
     type: Wrong word
+    tutor: ola
     why: “Lift” is رفع and “weights” is أثقال. أعمل وزن is “do weight”, word for word from English.
     n: 86
     native: false
@@ -666,6 +688,7 @@
     ar: أحيانًا أنا بكون سلبي.
     wrong: أنا بكون ناس سلبية
     type: Wrong word
+    tutor: ola
     why: ناس is “people”. For yourself, just say سلبي.
     oops: I'm negative people
     star: true
@@ -678,6 +701,7 @@
     ar: بيزعجني
     wrong: بيوجعني
     type: Wrong word
+    tutor: ola
     why: “Annoys me” is بيزعجني. بيوجعني is for pain.
     oops: It hurts me
     n: 68
@@ -724,6 +748,7 @@
     ar: تخصص
     wrong: خصوصي
     type: Wrong word
+    tutor: ola
     why: What you study at university is تخصص. خصوصي means “private”.
     oops: private
     n: 24
@@ -777,6 +802,7 @@
     ar: سيء
     wrong: خايب
     type: Wrong word
+    tutor: ola
     why: “Bad” is سيء. خايب is Tunisian and Moroccan.
     n: 13
     native: false
@@ -824,6 +850,7 @@
     ar: الأنبياء
     wrong: نبي
     type: Wrong form of the word
+    tutor: ola
     why: نبي is one prophet. The plural is أنبياء.
     n: 93
     native: false
@@ -834,6 +861,7 @@
     ar: أنا صايم اليوم.
     wrong: أنا صاوم
     type: Wrong form of the word
+    tutor: ola
     why: '“Fasting” follows the pattern فاعل: صام becomes صايم.'
     n: 85
     native: false
@@ -855,6 +883,7 @@
     ar: أنا شخص صبور
     wrong: صابر
     type: Wrong form of the word
+    tutor: ola
     why: “Patient”, as someone’s character, is صبور.
     n: 69
     native: false
@@ -887,6 +916,7 @@
     ar: صعوبة مختلفة
     wrong: أصعب مختلف
     type: Wrong form of the word
+    tutor: ola
     why: “Difficulty” is the noun صعوبة. أصعب means “harder”. The noun is feminine, so the adjective is مختلفة.
     oops: harder different
     n: 46
@@ -918,6 +948,7 @@
     ar: لحمة
     wrong: لحم
     type: Wrong form of the word
+    tutor: ola
     why: For meat you eat, it’s لحمة, with ة.
     n: 14
     native: false
@@ -933,6 +964,7 @@
     ar: الكذب هو أكتر إشي بيزعجني
     wrong: الكذّاب
     type: Words that sound alike
+    tutor: ola
     why: الكذب is lying. الكذّاب is the liar.
     oops: the liar
     n: 64
@@ -944,6 +976,7 @@
     ar: ما في داعي
     wrong: ما في ضايع
     type: Words that sound alike
+    tutor: ola
     why: داعي is a need or a reason. ضايع means “lost”.
     oops: There's no lost
     n: 65
@@ -955,6 +988,7 @@
     ar: سيدي
     wrong: صيدي
     type: Words that sound alike
+    tutor: ola
     why: سيدي starts with a light س, not a heavy ص.
     n: 66
     native: false
@@ -1038,6 +1072,7 @@
     ar: أنا بكره
     wrong: بكرة
     type: Words that sound alike
+    tutor: ola
     why: بكره (bakrah) is “I hate”. بكرة (bukra) is “tomorrow”.
     oops: tomorrow
     n: 43
@@ -1049,6 +1084,7 @@
     ar: الأمان
     wrong: الأمين
     type: Words that sound alike
+    tutor: ola
     why: الأمان (il-aman) is security. الأمين (il-amin) is someone you can trust.
     oops: the trustworthy guy
     n: 44
@@ -1060,6 +1096,7 @@
     ar: شعور
     wrong: شعار
     type: Words that sound alike
+    tutor: ola
     why: شعور is a feeling. شعار is a slogan.
     oops: a slogan
     n: 45
@@ -1103,6 +1140,7 @@
     ar: الخبرة أهم
     wrong: الخبرة أفهم
     type: Words that sound alike
+    tutor: ola
     why: أهم is “more important”. أفهم, with ف, is “I understand”.
     oops: Experience, I understand
     n: 23
@@ -1114,6 +1152,7 @@
     ar: سهل
     wrong: ساحل
     type: Words that sound alike
+    tutor: ola
     why: سهل, with ه, is “easy”. ساحل, with ح and a long a, is the coast.
     oops: the coast
     n: 12

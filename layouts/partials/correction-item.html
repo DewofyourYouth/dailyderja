@@ -7,7 +7,7 @@
   {{- $day := (time.AsTime $i.date).Format "2006-01-02" }}
   {{- $lesson := false }}
   {{- with site.GetPage "/lessons" }}{{ range .RegularPages }}{{ if and (eq .Params.variety "shami") (eq (.Date.Format "2006-01-02") $day) }}{{ $lesson = . }}{{ end }}{{ end }}{{ end }}
-  <p class="corr__meta">Corrected{{ with $i.tutor }}{{ with index site.Data.tutors . }} by {{ .name }}{{ end }}{{ end }} on {{ (time.AsTime $i.date).Format "2 January 2006" }}{{ if $i.native }}, recorded by a native speaker{{ end }}.
+  <p class="corr__meta">Corrected{{ with $i.tutor }}{{ with index site.Data.tutors . }} by <a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>{{ end }}{{ end }} on {{ (time.AsTime $i.date).Format "2 January 2006" }}{{ if $i.native }}, recorded by a native speaker{{ end }}.
     {{ with $lesson }}Lesson: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}
     {{ if .onIndex }}{{ with $i.post }}{{ with site.GetPage (printf "/blog/%s" .) }}Blog post: <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>.{{ end }}{{ end }}{{ end }}</p>
 </details>

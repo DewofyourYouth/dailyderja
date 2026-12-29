@@ -72,6 +72,7 @@ sentences:
 - ar: مصاب · مصابة · مصابين
   en: Injured (m · f · pl.)
   audio: /audio/lessons/masab-masabin.mp3
+tutor: ola
 wordsToo: true
 ---
 
