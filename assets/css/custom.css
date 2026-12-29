@@ -5054,6 +5054,13 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 .corr__en { font-size: 1.15rem; font-weight: 600; }
 .corr summary:hover .corr__en { color: var(--corr-gold); }
 .corr__n { color: var(--corr-soft); font-variant-numeric: tabular-nums; }
+.corr-cmp { width: 100%; max-width: 38rem; margin: 1.1rem 0 0.4rem; border-collapse: collapse; line-height: 1.5; }
+.corr-cmp :is(th, td) { padding: 0.5rem 0.9rem 0.5rem 0; text-align: left; vertical-align: top; border-top: 1px solid var(--corr-line); font-weight: 400; }
+.corr-cmp thead th { border-top: 0; font-size: 0.92rem; color: var(--corr-soft); }
+.corr-cmp td [lang="ar"] { display: block; text-align: left; font-family: "Zain", system-ui, sans-serif; font-weight: 700; font-size: 1.3rem; color: var(--corr-gold); }
+.corr-cmp__ipa { display: block; font-size: 0.9rem; color: var(--corr-soft); overflow-wrap: anywhere; }
+.corr-note { max-width: 38rem; line-height: 1.6; }
+.corrections .corr-note p { margin-top: 0.7rem; }
 .corrections .corr__meta { font-size: 0.92rem; color: var(--corr-soft); padding: 0.35rem 0 1.1rem; }
 .corr__meta a { text-decoration: underline; text-underline-offset: 3px; }
 .post-corrections { margin: 2.8rem 0; padding-top: 1.6rem; position: relative; }

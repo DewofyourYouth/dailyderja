@@ -8,7 +8,7 @@
     <p class="corr-a__right">{{ range first (sub (len $words) 1) $words }}{{ . }} {{ end }}<span class="corr-a__last">{{ index (last 1 $words) 0 }}&nbsp;<span class="corr-a__sahh" title="Correct" aria-hidden="true">صح</span></span></p>
     {{ with $i.audio }}{{ partial "audio-pron.html" (dict "src" . "page" $.page "label" $i.ar) }}{{ end }}
   </div>
-  <p class="corr-a__wrong" dir="ltr" lang="en">I {{ .verb }} <del dir="rtl" lang="ar">{{ $i.wrong }}</del>
+  <p class="corr-a__wrong" dir="ltr" lang="en">I {{ $i.verb | default .verb }} <del dir="rtl" lang="ar">{{ $i.wrong }}</del>
     {{- if .meant }}{{ with $i.oops }}, which means “{{ strings.TrimSuffix "." . }}.”{{ end }}{{ end }}{{ if not (and .meant $i.oops) }}{{ if not (strings.HasSuffix $i.wrong ".") }}.{{ end }}{{ end }}</p>
   {{ with $i.why }}<p class="corr-a__why" dir="ltr" lang="en">{{ if $.type }}<b>{{ $i.type }}.</b> {{ end }}{{ . }}</p>{{ end }}
 </div>
