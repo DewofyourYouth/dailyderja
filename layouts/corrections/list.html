@@ -51,6 +51,7 @@
     {{ $n := 0 }}{{ range $rules }}{{ $n = add $n (len (where .items "tutor" $key)) }}{{ end }}
     {{ if $n }}{{ with $t }}<p class="corr-posts"><a href="{{ .url }}" data-tutor="{{ .name }}" target="_blank" rel="noopener noreferrer sponsored">{{ .name }}</a>, who teaches on {{ .platform }} (referral link), caught {{ $n }} of these.</p>{{ end }}{{ end }}
     {{ end }}
+    <p class="corr-posts">Found one I missed, or have a good one of your own? <a href="#your-turn">Leave it in the comments</a>.</p>
     <div class="corr-tools">
       <button type="button" class="corr-all" id="corr-all" aria-pressed="false" hidden>Test yourself: hide the answers</button>
       {{ partial "audio-source-note.html" . }}
@@ -67,6 +68,11 @@
     <div>{{ range .items }}{{ partial "correction-item.html" (dict "item" . "page" $ "open" true "onIndex" true) }}{{ end }}</div>
   </section>
   {{ end }}
+
+  <section class="corr-yours" id="your-turn">
+    {{ partial "comments-call.html" (dict "onIndex" true) }}
+    {{ partial "comments.html" . }}
+  </section>
 </article>
 <script>
 (function () {

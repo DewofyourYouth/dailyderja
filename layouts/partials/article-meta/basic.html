@@ -67,6 +67,11 @@
   {{ end }}
 
 
+  {{/* Straight to the comments, from the top of a post */}}
+  {{ if and (eq $scope "single") (eq .Section "blog") (.Params.showComments | default (.Site.Params.article.showComments | default false)) }}
+    {{ $meta.Add "partials" (slice `<a class="to-comments" href="#comments">Comments</a>`) }}
+  {{ end }}
+
   <div class="flex flex-row flex-wrap items-center">
     {{/* Output partials */}}
     {{ with ($meta.Get "partials") }}

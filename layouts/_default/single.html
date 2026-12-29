@@ -121,9 +121,10 @@
       {{ partial "article-pagination.html" . }}
       {{ if .Params.showComments | default (site.Params.article.showComments | default false) }}
         {{ if templates.Exists "partials/comments.html" }}
-          <div class="pt-3">
+          <div class="pt-3" id="comments">
             <hr class="border-dotted border-neutral-300 dark:border-neutral-600">
             <div class="pt-3">
+              {{ if eq .Section "blog" }}{{ partial "comments-call.html" (dict "onIndex" false) }}{{ end }}
               {{ partial "comments.html" . }}
             </div>
           </div>
