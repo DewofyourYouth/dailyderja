@@ -1,19 +1,19 @@
 ---
 title: "Learning Through My Mistakes"
-description:
-summary: "Introducing a new corrections section on the blog to share common Arabic mistakes and turn them into teaching moments for learners."
+description: "Why I gave my Shami Arabic mistakes their own page: to learn from the ones I keep repeating, and to make getting it wrong a fun part of learning."
+summary: "Making mistakes in Arabic should be fun, not embarrassing. So I gave mine their own page, to learn from the ones I keep repeating and maybe help other learners too."
 date: 2026-12-29T23:46:04+03:00
 tags:
   - shami-arabic
+  - levantine-arabic
   - language-learning
-  - mistakes-as-method
-  - blog-feature
+  - grammar
+  - vocabulary
   - error-correction
-  - learning-process
 categories:
   - language-learning
-difficulty_level:
-pullquote:
+difficulty_level: easy
+pullquote: "حبّيت أعمل قسم خاص بالمدوّنة وأخلّيه ممتع، لأنه الغلط جزء من التعلّم."
 draft: false
 dialects:
   - shami
@@ -41,15 +41,9 @@ cssclasses:
 
 ## خاطِرة
 
-قررت أحط أغلاطي بالعربي عالمدونة.
+قرّرت أحطّ أغلاطي بالعربي عالمدوّنة، عشان ممكن تساعدني أتعلّم من أغلاطي، ويمكن كمان تساعد ناس تانيين يتعلّموا عربي. في منها أغلاط بكرّرها كتير، لأني تعوّدت عليها.
 
-عشان ممكن هم يعاونوا الناس التانيين يتعلموا عربي، وكمان ممكن يعاونوا ويتعلموا من أغلاطي.
-
-في أغلاط بكرّرها كتير، لأنه اتعوّدت عالغلط.
-
-وحبّيت أعمل قسم خاص بالمدوّنة، لأنه الغلط جزء من التعلّم.
-
-تقدر تشوف كل أغلاطي عامل بالقسم corrections.
+وحبّيت أعمل قسم خاص بالمدوّنة وأخلّيه ممتع، لأنه الغلط جزء من التعلّم. بتقدر تشوف كل أغلاطي بقسم [corrections](/corrections/).
 
 {{< subscribe >}}
 
@@ -57,6 +51,12 @@ cssclasses:
 
 | Arabic | IPA | Meaning |
 | ------ | --- | ------- |
+| قرّرت أحطّ | /garˈraret aˈħutˤː/ | I decided to put (no بـ on the second verb) |
+| بكرّرها كتير | /bakarˈrerha ktiːr/ | I repeat them a lot (ـها = «them», for things) |
+| تعوّدت عليها | /tʕawˈwadet ʕaˈleːha/ | I got used to them (تعوّد على = «to get used to») |
+| الغلط جزء من التعلّم | /elˈɣalatˤ ˈdʒuzuʔ men etˈtaʕallom/ | mistakes are part of learning |
+| أخلّيه ممتع | /axalˈliː ˈmumteʕ/ | make it fun (خلّى = «to make, to let») |
+| بتقدر تشوف | /ˈbtigdar tʃuːf/ | you can see |
 
 ---
 {{< ltr >}}
