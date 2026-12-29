@@ -141,7 +141,7 @@
       shami_ipa: metˈʕawwed ʕaˈleːha
       tunisian: متعوّد عليهم
       tunisian_ipa: mitˈʕawwid ˈʕliːhum
-    note: 'I got used to this one from Tunisian, which generally uses the plural ـهم for things too. (The نـ in the Tunisian verbs means “I”, not “we”.) I’ve done it many times in Shami, and I keep forgetting the rule, even though a tutor taught it to me in November ([number 21](#c-kalimat-saabe)). I think I’ve been corrected once or twice. Usually nobody says anything, because they know what I mean, which is very kind and no help at all.
+    note: 'I got used to this one from Tunisian, which generally uses the plural ـهم for things too. (The نـ in the Tunisian verbs means “I”, not “we”.) I’ve done it many times in Shami, and I keep forgetting the rule, even though a tutor corrected me on it in November, with an adjective ([number 21](#c-kalimat-saabe)). With ـهم, I think I’ve been corrected once or twice. Usually nobody says anything, because they know what I mean, which is very kind and no help at all.
 
 
       ـهم isn’t always wrong in Shami, either. Levantine speakers also use the plural for things in some contexts, and I’ve heard a tutor do it about sentences. But ـها is the common pattern, and the one I’m trying to make a habit.'
@@ -219,7 +219,7 @@
     wrong: في رأيتي
     type: Gender agreement
     tutor: ola
-    why: The ت in ـتي only comes with words that end in ة. رأي doesn’t, so it’s رأيي.
+    why: The ت in ـتي only comes with words that end in ة. رأي doesn’t, so it’s رأيي. I got the extra ت from Hebrew, where “my opinion” is דעתי.
     n: 22
     native: false
     audio: /audio/corrections/fi-rayi.mp3
@@ -640,7 +640,7 @@
 - id: right-word
   title: Wrong word
   tip: Usually a word carried over from English, Tunisian or formal Arabic.
-  lessons: 14
+  lessons: 13
   items:
   - id: linguist
     date: '2026-12-28'
@@ -762,18 +762,6 @@
     n: 39
     native: false
     audio: /audio/corrections/correction-btishbah-vs-mbayyne.mp3
-  - id: shofan-vs-shair
-    date: '2026-11-09'
-    en: oats
-    ar: شوفان
-    wrong: شعير
-    type: Wrong word
-    tutor: hadil
-    why: Oats are شوفان. شعير is barley.
-    oops: barley
-    n: 30
-    native: false
-    audio: /audio/corrections/shofan-vs-shair.mp3
   - id: takhassus-major
     date: '2026-11-08'
     en: a university major
