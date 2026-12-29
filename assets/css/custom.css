@@ -5088,3 +5088,14 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 .learn__more { margin: 0.4rem 0 0; font-size: 1.05rem; font-weight: 600; color: var(--color-accent-dark, #9f6429); }
 .learn__more a { text-decoration: underline; text-underline-offset: 4px; }
 .dark .learn__more { color: var(--color-accent-light, #ebd3aa); }
+
+/* Invitation above the comments (posts and /corrections/) */
+.comments-call { max-width: 42rem; margin: 0.4rem 0 1.6rem; font-family: var(--font-body); }
+.comments-call h2 { margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 700; font-size: 1.45rem; line-height: 1.25; color: var(--color-accent-dark, #9f6429); }
+.comments-call p { margin: 0 0 0.5rem; font-size: 1.05rem; line-height: 1.6; color: var(--color-text-500, #6a5836); }
+.comments-call a { text-decoration: underline; text-underline-offset: 3px; }
+.dark .comments-call h2 { color: var(--color-accent-light, #ebd3aa); }
+.dark .comments-call p { color: #cbb68d; }
+.corr-yours { margin-top: 3.2rem; padding-top: 1.6rem; border-top: 1px solid var(--corr-line); scroll-margin-top: 6rem; }
+#comments { scroll-margin-top: 6rem; }
+.to-comments { text-decoration: underline; text-underline-offset: 3px; }
