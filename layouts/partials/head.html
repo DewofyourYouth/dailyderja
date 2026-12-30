@@ -276,6 +276,7 @@
 
   {{/* Analytics — production only, so local `hugo server` visits stay out of GA */}}
   {{ if hugo.IsProduction }}
+    {{ partial "tracking-guard.html" . }}
     {{ partial "analytics/main.html" .Site }}
   {{ end }}
 

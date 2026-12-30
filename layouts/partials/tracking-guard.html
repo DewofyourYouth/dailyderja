@@ -1,0 +1,19 @@
+{{- /* Keeps your own visits out of Google Analytics. Must run before the Google tag.
+     Opt out: visit /?notrack=1 once per browser. Opt back in: /?notrack=0.
+     Same switch as dewofyouryouth.com. "ga-disable-<ID>" is Google's own off switch:
+     while it is true, nothing is sent, custom events included. */ -}}
+{{- with site.Config.Services.GoogleAnalytics.ID -}}
+<script>
+  (function () {
+    var KEY = "ga_opt_out";
+    var notrack = new URLSearchParams(location.search).get("notrack");
+    var optedOut = notrack === "1";
+    try {
+      if (notrack === "1") localStorage.setItem(KEY, "1");
+      if (notrack === "0") localStorage.removeItem(KEY);
+      optedOut = optedOut || localStorage.getItem(KEY) === "1";
+    } catch (e) {}
+    if (optedOut) window["ga-disable-{{ . }}"] = true;
+  })();
+</script>
+{{- end }}
