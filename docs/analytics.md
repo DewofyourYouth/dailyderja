@@ -80,3 +80,9 @@ path dimension. Only register it if you need it in an event-scoped report.
 - Don't submit the signup form with fake addresses to "test" it. Every submit creates a
   real Brevo contact and sends a real confirmation email; test once with your own address. Use GA4 DebugView with a
   local/stubbed build instead.
+
+## Keeping your own visits out
+
+Visit `/?notrack=1` once in each browser (computer and phone). That browser sends nothing
+to GA from then on; `/?notrack=0` turns it back on. Clearing site data resets it. Same switch
+as dewofyouryouth.com. Code: `layouts/partials/tracking-guard.html`.
