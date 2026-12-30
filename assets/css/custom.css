@@ -5094,6 +5094,7 @@ body:has(#mobile-menu-toggle:checked) #bmc-iframe {
 .comments-call h2 { margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 700; font-size: 1.45rem; line-height: 1.25; color: var(--color-accent-dark, #9f6429); }
 .comments-call p { margin: 0 0 0.5rem; font-size: 1.05rem; line-height: 1.6; color: var(--color-text-500, #6a5836); }
 .comments-call a { text-decoration: underline; text-underline-offset: 3px; }
+.comments-call p.comments-call__ar { font-size: 1.25rem; line-height: 1.9; text-align: right; }
 .dark .comments-call h2 { color: var(--color-accent-light, #ebd3aa); }
 .dark .comments-call p { color: #cbb68d; }
 .corr-yours { margin-top: 3.2rem; padding-top: 1.6rem; border-top: 1px solid var(--corr-line); scroll-margin-top: 6rem; }
