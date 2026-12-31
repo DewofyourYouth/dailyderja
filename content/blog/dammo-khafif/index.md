@@ -1,7 +1,7 @@
 ---
 title: Light Blood, Heavy Blood
-seoTitle: "«دمّه خفيف» and «دمّه تقيل» in Shami Arabic"
-description: "What the Shami expressions «دمّه خفيف» (light blood) and «دمّه تقيل» (heavy blood) mean: fun company vs tiresome company, with examples and IPA."
+seoTitle: 'Dammo Khafif (دمه خفيف) Meaning: "Light Blood" in Arabic'
+description: 'What does "dammo khafif" (دمه خفيف / دمها خفيف) mean in Levantine Arabic? "Light blood" is someone fun; "heavy blood" (دمه ثقيل) is tiresome. Examples, IPA, audio.'
 summary: "In Shami, blood is either light or heavy: دمّه خفيف is someone fun to sit with, دمّه تقيل is someone you want to escape. Meaning and examples."
 date: 2026-10-14T12:00:00+03:00
 tags:
@@ -28,6 +28,13 @@ audioSource: tts
 cssclasses:
   - arabic-note
 review_status: needs-native-check
+recommend:
+  - slug: ballit-il-bahr
+    why: "Another everyday Shami expression with a literal meaning you would never guess: «روح بلّط البحر», go pave the sea."
+  - slug: il-ird-b-ein-immo-ghazal
+    why: "A Shami proverb in the same format: «القرد بعين أمّه غزال», to his mother, the monkey is a gazelle."
+  - slug: shami-tunsi-differences
+    why: "Ten everyday words side by side in Tunisian and Shami, with audio in both dialects and a video."
 ---
 
 ## خاطِرة

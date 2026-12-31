@@ -1,7 +1,7 @@
 ---
 title: Go Pave the Sea
-seoTitle: "«بلّط البحر»: A Dismissive Shami Arabic Expression"
-description: "What the Shami Arabic expression «بلّط البحر» (go pave the sea) means, when to use it, how rude it is, and example sentences with IPA."
+seoTitle: 'Ballit il-Bahr (بلّط البحر) Meaning: "Go Pave the Sea" in Arabic'
+description: 'What does "ballit il-bahr" (بلّط البحر / balti el bahar) mean in Levantine Arabic? Literally "go pave the sea"—meaning, when to use it, examples, IPA, and audio.'
 summary: "«روح بلّط البحر»: the Levantine way to say «do whatever you want, it won't change anything». Meaning, tone and examples."
 date: 2026-10-08T01:55:00+03:00
 tags:
@@ -25,11 +25,22 @@ postLang: ar
 audioSource: tts
 cssclasses:
   - arabic-note
+recommend:
+  - slug: dammo-khafif
+    why: "Another Shami expression to take apart: «دمّه خفيف», light blood, is how you say someone is fun to be around."
+  - slug: il-ird-b-ein-immo-ghazal
+    why: "A Shami proverb in the same format: «القرد بعين أمّه غزال», to his mother, the monkey is a gazelle."
+  - slug: code-switching-small-words
+    why: "The small words that differ between Shami and Tunisian, sorted by type: question words, time words, connectors and false friends, with audio."
 ---
 
 ## خاطِرة
 
 في تعبير شامي بحبّه كتير: «بلّط البحر».
+
+{{< ltr >}}
+*Ballit il-bahr* (also spelled *balti el bahar*) means "go pave the sea." You'll often hear it with "go" in front: روح بلّط البحر.
+{{</ ltr >}}
 
 حرفيًا، يعني تحطّ بلاط على البحر. وهاد إشي مستحيل. ما حدا بيقدر يبلّط البحر.
 
