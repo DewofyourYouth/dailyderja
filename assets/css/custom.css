@@ -1034,10 +1034,9 @@ section.article-ltr {
   position: relative;
   z-index: 1;
   margin: 0;
-  padding: clamp(1.3rem, 2.5vw, 1.6rem) clamp(1.9rem, 8vw, 3.75rem) clamp(0.9rem, 2vw, 1.1rem);
+  padding: clamp(1.3rem, 2.5vw, 1.6rem) clamp(1.9rem, 8vw, 3.75rem) 0.3rem;
   max-width: 46em;
   margin-inline: auto;
-  border-bottom: 1px solid var(--h-line);
   text-align: center;
   font-family: var(--font-body);
   font-weight: 500;
@@ -1045,6 +1044,32 @@ section.article-ltr {
   line-height: 1.45;
   color: var(--h-ink-soft);
 }
+
+/* Quiet follow row under the tagline; carries the rule that closes the intro.
+   Same width and font size as the tagline so the rule keeps its length. */
+.hp-hero__follow {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  max-width: 46em;
+  margin-inline: auto;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--h-line);
+  font-size: clamp(1rem, 0.4vw + 0.9rem, 1.15rem);
+}
+.hp-hero__follow a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1rem;
+  color: var(--h-ink-soft);
+  opacity: 0.8;
+}
+.hp-hero__follow a:hover { color: var(--h-accent-deep); opacity: 1; }
+.hp-hero__follow a:focus-visible { outline: 2px solid var(--h-accent-deep); outline-offset: -2px; opacity: 1; }
 
 .hp-hero__quote {
   margin: 0 0 0.6rem;

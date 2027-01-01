@@ -30,6 +30,14 @@
 
   <h1 class="hp-hero__tagline" dir="ltr" lang="en">{{ site.Params.tagline }}</h1>
 
+  {{/* Places to follow; the full list of author links is in the footer. */}}
+  {{ $follow := dict "whatsapp" "WhatsApp" "telegram" "Telegram" "youtube" "YouTube" "tiktok" "TikTok" "instagram" "Instagram" }}
+  <nav class="hp-hero__follow" aria-label="Follow">
+    {{ range site.Params.Author.links }}{{ range $name, $url := . }}{{ with index $follow $name }}
+    <a href="{{ $url }}" target="_blank" rel="me noopener noreferrer" title="{{ . }}" aria-label="{{ . }}">{{ partial "icon.html" $name }}</a>
+    {{ end }}{{ end }}{{ end }}
+  </nav>
+
   {{ $seriesTerm := "" }}
   {{ with $latest.GetTerms "series" }}{{ $seriesTerm = index . 0 }}{{ end }}
 
