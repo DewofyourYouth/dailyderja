@@ -19,7 +19,7 @@ form contents, or other personal data are sent — only paths, file names, and f
 | `tutor_page_click` | Any link to `/tutors/` clicked (nav, vocab-table CTA, learn page). | `cta_source`, `link_text`, `link_url` | `assets/js/tutor-cta.js` |
 | `tutor_platform_click` | Link to a tutoring platform (italki, Preply…) clicked, on **any** page (only `/tutors/` before 2026-12-28). Use the page path for where, `link_text` for which tutor. | `platform`, `tutor` (from `data-tutor`), `link_text`, `link_url` | `assets/js/tutor-cta.js` |
 | `community_click` | `.jc-btn` community button clicked (only if a page renders one). | `platform`, `link_url`, `page_path` | `assets/js/community-cta.js` |
-| `recommendation_click` | **New.** A same-site link inside an onward-reading block is clicked. One per click. | `rec_type` (`context`, `related`, `path`), `rec_location` (`article`, `home`, `start`, `learn`), `source_path`, `destination_path` | `assets/js/rec-tracking.js` |
+| `recommendation_click` | **New.** A same-site link inside an onward-reading block is clicked. One per click. | `rec_type` (`context`, `related`, `path`), `rec_location` (`article`, `home`, `home-more`, `start`, `learn`), `source_path`, `destination_path` | `assets/js/rec-tracking.js` |
 | `story_share` | **New.** The "Share to Instagram story" button under a post is used. One per completed share sheet, or per download click. | `share_method` (`share` = the phone's share sheet completed, not necessarily posted to Instagram; `download` = the card was downloaded instead), `page_path` | `assets/js/story-share.js` |
 | `signup_submitted` | **Not sent by site code.** GA4 custom event: `newsletter_signup` where `signup_status` = `submitted`. Created 2026-10-11, so no history before that. | Copied from `newsletter_signup` | GA4 Admin → Events → Custom configurations |
 | `signup_confirmed` | **Not sent by site code.** GA4 custom event: `page_view` where `page_location` contains `/welcome/` (a confirmed subscriber). Created 2026-10-11. | `page_view` built-ins | GA4 Admin → Events → Custom configurations |
@@ -34,6 +34,8 @@ and the signup submit).
 - `context`: the curated "Read it in context" / "Go deeper" box (`recommend:` frontmatter).
 - `related`: the "More Shami reading" / "More from the Tunisian archive" cards.
 - `path`: the four learning-path tiles (home, /start/, /learn/) and the compact row under posts.
+  On the homepage, `home` is the four tiles and `home-more` is the small row of links under them
+  (before 2027-01, `home` was the older set of tiles: reading, vocab, Tunisian vs Levantine, music).
 
 ## Submitted vs. confirmed signup
 
