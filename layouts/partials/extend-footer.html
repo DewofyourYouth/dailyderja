@@ -10,6 +10,9 @@ body {
   </style>
   {{ partial "subscribe-card.html" (dict "compact" true "location" "footer") }}
 
+  {{- /* Social links (params.author.links in languages.en.yaml) */ -}}
+  <nav class="flex justify-center text-xl" style="margin-top:1.5rem" aria-label="Social links">{{ partial "author-links.html" . }}</nav>
+
 {{- $plyr := resources.Get "js/plyr.min.js" | fingerprint -}}
 {{- $init := resources.Get "js/audio-init.js" | fingerprint -}}
 <script>
