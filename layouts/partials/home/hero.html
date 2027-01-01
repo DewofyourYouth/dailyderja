@@ -3,9 +3,6 @@
 {{ $star := `<svg viewBox="0 0 28 28" fill="none" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" stroke="currentColor" stroke-width="1.1"/><rect x="8" y="8" width="12" height="12" transform="rotate(45 14 14)" stroke="currentColor" stroke-width="1.1"/></svg>` }}
 {{ $medallion := `<svg viewBox="0 0 34 34" fill="none" aria-hidden="true" focusable="false"><circle cx="17" cy="17" r="15" stroke="currentColor" stroke-width="1"/><rect x="10" y="10" width="14" height="14" stroke="currentColor" stroke-width="1"/><rect x="10" y="10" width="14" height="14" transform="rotate(45 17 17)" stroke="currentColor" stroke-width="1"/></svg>` }}
 
-{{ $shamiCount := len (index site.Taxonomies.dialects "shami") }}
-{{ $tunCount := len (index site.Taxonomies.dialects "tunisian") }}
-
 {{ $posts := where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{ $posts = $posts.ByDate.Reverse }}
 
@@ -79,14 +76,6 @@
         </a>
       </div>
     </div>
-  </div>
-
-  <div class="hp-hero__stats">
-    <span class="hp-hero__stats-label">Read by dialect</span>
-    <a class="hp-stat hp-stat--shami" href="{{ "dialects/shami/" | relLangURL }}"><b dir="rtl" lang="ar">شامي</b> {{ $shamiCount }} Shami readings</a>
-    <a class="hp-stat hp-stat--tunisian" href="{{ "dialects/tunisian/" | relLangURL }}"><b dir="rtl" lang="ar">تونسي</b> {{ $tunCount }} Tunisian archive</a>
-    <a class="hp-hero__link" href="{{ "series/" | relLangURL }}">Series</a>
-    <a class="hp-hero__link" href="{{ "tutors/" | relLangURL }}">Tutors</a>
   </div>
 </section>
 {{ end }}
