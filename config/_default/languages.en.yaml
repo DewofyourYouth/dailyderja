@@ -11,13 +11,13 @@ params:
       - tiktok: "https://www.tiktok.com/@dewofyouryouth"
       - substack: "https://dailyderja.substack.com/"
       - github: "https://github.com/DewofyourYouth"
-      - instagram: "https://www.instagram.com/yaakshore/"
+      - instagram: "https://www.instagram.com/dewofyouryouth/"
       - discord: "https://discord.gg/wZuMGdUr3H"
       - link: "https://jacob-shore.com/"
 showMenu: true
 social:
   github: "dewofyouryouth"
   discord: "dew_of_your_youth"  
-  instagram: "yaakshore"
+  instagram: "dewofyouryouth"
   substack: "dailyderja.substack.com"
   youtube: "www.youtube.com/@dewofyouryouth"
